@@ -1,0 +1,1506 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>كورة ١٠١ — دليل الكورة للمبتدئين</title>
+<meta name="description" content="تعلّم الكورة بالعربي: القوانين، المراكز، الخطط، البطولات، الأندية، وكلام المحللين. يعمل أوفلاين من غير نت.">
+<meta name="theme-color" content="#07080A">
+<meta name="color-scheme" content="dark">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="كورة ١٠١">
+<style>/* ===== خطوط ===== */
+@font-face{font-family:Cairo;font-style:normal;font-weight:200 900;font-display:swap;
+  src:url(cairo-arabic.woff2) format('woff2');
+  unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC;}
+@font-face{font-family:Cairo;font-style:normal;font-weight:200 900;font-display:swap;
+  src:url(cairo-latin.woff2) format('woff2');
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+
+/* ===== أساسيات ===== */
+:root{
+  --ink:#07080A;
+  --ink2:#0B0D10;
+  --surface:rgba(255,255,255,.045);
+  --surface2:rgba(255,255,255,.075);
+  --line:rgba(236,229,212,.11);
+  --line2:rgba(236,229,212,.18);
+  --text:#EDE8DC;
+  --dim:#A29C90;
+  --dim2:#7D786E;
+  --accent:#3FCF93;
+  --accent-dim:rgba(63,207,147,.14);
+  --amber:#E3B25C;
+  --red:#E2604F;
+  --r:20px;
+  --pad:18px;
+  --maxw:720px;
+  --safe-b:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:var(--ink)}
+html,body{margin:0;padding:0}
+body{
+  font-family:Cairo,system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;
+  background:
+    radial-gradient(120% 70% at 50% -10%,rgba(28,74,58,.55) 0%,rgba(10,14,16,0) 62%),
+    radial-gradient(90% 50% at 100% 108%,rgba(120,84,32,.16) 0%,rgba(10,14,16,0) 60%),
+    linear-gradient(180deg,#080A0C 0%,#060708 100%);
+  background-attachment:fixed;
+  color:var(--text);
+  font-size:17px;line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+  min-height:100vh;
+  padding-bottom:calc(28px + var(--safe-b));
+  overflow-wrap:break-word;
+}
+::selection{background:rgba(63,207,147,.28)}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+h1,h2,h3,h4{margin:0;font-weight:800;line-height:1.35;letter-spacing:-.2px}
+p{margin:0 0 14px}
+ul{margin:0 0 16px;padding:0;list-style:none}
+svg{display:block}
+
+/* ===== إطار ===== */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}
+.topbar{
+  position:sticky;top:0;z-index:40;
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  background:linear-gradient(180deg,rgba(8,10,12,.94),rgba(8,10,12,.72));
+  border-bottom:1px solid rgba(236,229,212,.07);
+}
+.topbar .row{display:flex;align-items:center;gap:10px;height:62px;max-width:var(--maxw);margin:0 auto;padding:0 12px}
+.tb-title{font-size:1.02rem;font-weight:700;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.icon-btn{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  border:1px solid var(--line);background:rgba(255,255,255,.03);flex:0 0 auto;
+  transition:background .15s,border-color .15s;
+}
+.icon-btn:active{background:var(--surface2)}
+.brand{display:flex;align-items:center;gap:9px;font-weight:800;letter-spacing:.3px}
+.brand .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 14px rgba(63,207,147,.7)}
+
+/* ===== هيرو ===== */
+.hero{position:relative;padding:34px 0 10px;overflow:hidden}
+.hero .pitch{position:absolute;inset:-40px -60px auto -60px;height:320px;opacity:.5;pointer-events:none}
+.kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:.78rem;letter-spacing:.16em;font-weight:700;color:var(--amber);
+  text-transform:uppercase;margin-bottom:14px;
+}
+.kicker:before{content:"";width:26px;height:1px;background:linear-gradient(90deg,transparent,var(--amber))}
+.hero h1{
+  font-size:clamp(2.6rem,12vw,3.6rem);line-height:1.05;letter-spacing:-1.5px;margin:0 0 14px;
+  background:linear-gradient(160deg,#FFFDF6 10%,#D9D2C2 60%,#9C9587 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero .sub{font-size:1.06rem;color:var(--dim);max-width:34ch;margin-bottom:22px}
+.hero .stats{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.chip{
+  border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.84rem;
+  color:var(--dim);background:rgba(255,255,255,.02)
+}
+.chip b{color:var(--text);font-weight:700}
+
+/* ===== أزرار ===== */
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  min-height:58px;padding:0 22px;border-radius:16px;font-weight:700;font-size:1.02rem;
+  border:1px solid var(--line2);background:rgba(255,255,255,.05);
+  transition:transform .12s ease,background .15s;width:100%;
+}
+.btn:active{transform:scale(.985)}
+.btn.primary{
+  background:linear-gradient(180deg,#4BE0A2,#2FB37C);color:#04120C;border-color:rgba(255,255,255,.16);
+  box-shadow:0 10px 30px -12px rgba(63,207,147,.6)
+}
+.btn.ghost{background:transparent}
+.btn.small{min-height:46px;font-size:.92rem;padding:0 16px;border-radius:13px}
+.btn-row{display:flex;gap:10px;margin-top:6px}
+
+/* ===== كروت الأقسام ===== */
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;margin:38px 0 14px}
+.sec-head h2{font-size:1.16rem;letter-spacing:-.3px}
+.sec-head .more{font-size:.86rem;color:var(--dim2)}
+.card-list{display:flex;flex-direction:column;gap:12px}
+.card{
+  position:relative;display:block;border:1px solid var(--line);border-radius:var(--r);
+  padding:18px 18px 16px;
+  background:linear-gradient(158deg,rgba(255,255,255,.055),rgba(255,255,255,.012));
+  overflow:hidden;transition:border-color .16s,transform .12s;
+}
+.card:active{transform:scale(.993);border-color:var(--line2)}
+.card .num{
+  position:absolute;top:12px;left:16px;font-size:1.05rem;font-weight:800;color:var(--amber);opacity:.65;
+  letter-spacing:.05em;
+}
+.card h3{font-size:1.14rem;margin-bottom:6px;padding-left:34px}
+.card .tag{color:var(--dim);font-size:.9rem;margin-bottom:12px;padding-left:34px}
+.card .meta{display:flex;align-items:center;gap:10px;font-size:.78rem;color:var(--dim2)}
+.bar{height:4px;border-radius:99px;background:rgba(255,255,255,.08);flex:1;overflow:hidden}
+.bar > i{display:block;height:100%;background:linear-gradient(90deg,#2FB37C,#4BE0A2);border-radius:99px;width:0}
+
+/* ===== قائمة دروس ===== */
+.lesson-list{display:flex;flex-direction:column;gap:10px;margin:8px 0 10px}
+.lrow{
+  display:flex;align-items:center;gap:14px;padding:16px;border:1px solid var(--line);
+  border-radius:16px;background:rgba(255,255,255,.028);min-height:64px;
+}
+.lrow:active{background:rgba(255,255,255,.06)}
+.lrow .n{
+  width:34px;height:34px;flex:0 0 auto;border-radius:11px;display:grid;place-items:center;
+  font-size:.86rem;font-weight:700;color:var(--dim);border:1px solid var(--line);background:rgba(0,0,0,.2)
+}
+.lrow.done .n{color:#04120C;background:var(--accent);border-color:transparent}
+.lrow .t{flex:1;font-size:.99rem;font-weight:600;line-height:1.5}
+.lrow .chev{color:var(--dim2);flex:0 0 auto}
+
+/* ===== صفحة الدرس ===== */
+.lesson{padding-top:22px}
+.lesson .eyebrow{font-size:.78rem;letter-spacing:.14em;color:var(--amber);font-weight:700;margin-bottom:10px}
+.lesson h1{font-size:clamp(1.6rem,6.5vw,2.1rem);margin-bottom:12px;line-height:1.3}
+.lesson .lead{font-size:1.05rem;color:var(--dim);margin-bottom:24px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.lesson .body p{color:#DCD6C9}
+.lesson .body h3{font-size:1.06rem;color:var(--text);margin:26px 0 10px;display:flex;align-items:center;gap:9px}
+.lesson .body h3:before{content:"";width:4px;height:16px;border-radius:2px;background:var(--accent);flex:0 0 auto}
+.lesson .body ul li{position:relative;padding-right:20px;margin-bottom:10px;color:#DCD6C9}
+.lesson .body ul li:before{
+  content:"";position:absolute;right:4px;top:.72em;width:6px;height:6px;border-radius:50%;
+  background:var(--amber);opacity:.75
+}
+.tip{
+  border:1px solid rgba(63,207,147,.24);border-right:3px solid var(--accent);
+  background:linear-gradient(90deg,rgba(63,207,147,.1),rgba(63,207,147,.03));
+  border-radius:14px;padding:14px 16px;margin:18px 0;font-size:.97rem;color:#D8E6DE
+}
+.tip b{color:var(--accent)}
+.ex{
+  border-right:3px solid rgba(227,178,92,.6);background:rgba(227,178,92,.06);
+  border-radius:14px;padding:14px 16px;margin:18px 0;font-size:.95rem;color:#E4D9C4
+}
+.lesson-foot{display:flex;gap:10px;margin:28px 0 6px;flex-wrap:wrap}
+.lesson-foot .btn{flex:1 1 45%}
+
+/* ===== اختبار ===== */
+.quiz-top{display:flex;align-items:center;gap:12px;margin:18px 0 16px}
+.quiz-top .cnt{font-size:.84rem;color:var(--dim);white-space:nowrap}
+.qcard{border:1px solid var(--line);border-radius:var(--r);padding:20px 18px;background:linear-gradient(158deg,rgba(255,255,255,.05),rgba(255,255,255,.012))}
+.qcard h2{font-size:1.12rem;margin-bottom:18px;line-height:1.6}
+.opt{
+  display:flex;align-items:center;gap:12px;width:100%;text-align:right;min-height:60px;
+  padding:14px 16px;margin-bottom:10px;border-radius:14px;border:1px solid var(--line2);
+  background:rgba(255,255,255,.035);font-size:.98rem;line-height:1.5;transition:background .15s,border-color .15s;
+}
+.opt:active{background:rgba(255,255,255,.08)}
+.opt .mark{width:26px;height:26px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;font-size:.78rem;flex:0 0 auto;color:var(--dim)}
+.opt.ok{border-color:rgba(63,207,147,.7);background:rgba(63,207,147,.14)}
+.opt.ok .mark{background:var(--accent);border-color:transparent;color:#04120C;font-weight:700}
+.opt.no{border-color:rgba(226,96,79,.65);background:rgba(226,96,79,.12)}
+.opt.no .mark{background:var(--red);border-color:transparent;color:#120404;font-weight:700}
+.opt[disabled]{opacity:.9}
+.why{
+  margin-top:6px;padding:14px 16px;border-radius:14px;font-size:.94rem;line-height:1.75;
+  background:rgba(255,255,255,.045);border:1px solid var(--line);color:#DCD6C9
+}
+.why b{color:var(--accent);font-weight:700}
+.score{
+  text-align:center;border:1px solid var(--line);border-radius:var(--r);padding:28px 20px;
+  background:radial-gradient(90% 120% at 50% 0%,rgba(63,207,147,.12),rgba(255,255,255,.015));
+}
+.score .big{font-size:2.6rem;font-weight:800;letter-spacing:-1px}
+.score .big span{font-size:1.1rem;color:var(--dim);font-weight:600}
+.score .msg{color:var(--dim);margin:8px 0 20px}
+
+/* ===== قاموس ===== */
+.searchbar{position:sticky;top:62px;z-index:30;padding:12px 0;background:linear-gradient(180deg,rgba(7,8,10,.97),rgba(7,8,10,.86))}
+.searchbar input{
+  width:100%;min-height:56px;border-radius:16px;border:1px solid var(--line2);
+  background:rgba(255,255,255,.05);color:var(--text);padding:0 18px;font-size:1rem;font-family:inherit;
+  outline:none;
+}
+.searchbar input::placeholder{color:var(--dim2)}
+.searchbar input:focus{border-color:rgba(63,207,147,.5)}
+.gitem{border-bottom:1px solid rgba(236,229,212,.07);padding:15px 0}
+.gitem .gt{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:4px}
+.gitem .gt b{font-size:1.02rem;font-weight:700}
+.gitem .gt span{font-size:.72rem;letter-spacing:.08em;color:var(--dim2);text-transform:uppercase}
+.gitem p{margin:0;color:var(--dim);font-size:.94rem;line-height:1.7}
+.empty{color:var(--dim2);text-align:center;padding:40px 0;font-size:.95rem}
+
+/* ===== نتيجة بحث ===== */
+.rlist{display:flex;flex-direction:column;gap:10px;margin-top:8px}
+.ritem{display:block;padding:15px 16px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.03)}
+.ritem .rk{font-size:.72rem;letter-spacing:.1em;color:var(--amber);font-weight:700;margin-bottom:5px}
+.ritem .rt{font-size:.99rem;font-weight:600;margin-bottom:4px}
+.ritem .rx{font-size:.88rem;color:var(--dim);line-height:1.65}
+
+/* ===== اختيار الفريق ===== */
+.pick-prog{height:4px;border-radius:99px;background:rgba(255,255,255,.08);margin:14px 0 22px;overflow:hidden}
+.pick-prog > i{display:block;height:100%;background:linear-gradient(90deg,#2FB37C,#4BE0A2);width:0;transition:width .3s}
+.result-card{border:1px solid rgba(63,207,147,.3);border-radius:var(--r);padding:24px 20px;background:radial-gradient(90% 120% at 50% 0%,rgba(63,207,147,.14),rgba(255,255,255,.015))}
+.result-card h2{font-size:1.4rem;margin-bottom:10px}
+.result-card p{color:#DCD6C9}
+.fit{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.fit span{border:1px solid var(--line2);border-radius:999px;padding:8px 14px;font-size:.86rem;color:var(--text);background:rgba(255,255,255,.04)}
+
+/* ===== تثبيت ===== */
+.install{
+  display:flex;align-items:center;gap:14px;border:1px solid rgba(63,207,147,.3);border-radius:18px;
+  padding:16px;margin:26px 0 10px;background:linear-gradient(120deg,rgba(63,207,147,.12),rgba(255,255,255,.02));
+}
+.install .txt{flex:1;font-size:.92rem;color:var(--dim)}
+.install .txt b{display:block;color:var(--text);font-size:1rem;margin-bottom:2px}
+.install .btn{width:auto;flex:0 0 auto;min-height:48px;padding:0 18px;font-size:.92rem}
+
+/* ===== فوتر ===== */
+.foot{margin:44px 0 10px;padding-top:20px;border-top:1px solid var(--line);text-align:center}
+.foot .sig{font-weight:800;letter-spacing:.22em;font-size:.86rem;color:var(--amber);opacity:.85}
+.foot .sm{font-size:.76rem;color:var(--dim2);margin-top:8px;letter-spacing:.04em}
+
+/* ===== تنقل سفلي ===== */
+.tabbar{
+  position:fixed;bottom:0;left:0;right:0;z-index:45;display:flex;
+  background:linear-gradient(180deg,rgba(10,12,14,.82),rgba(8,10,12,.98));
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-top:1px solid rgba(236,229,212,.09);
+  padding-bottom:var(--safe-b);
+}
+.tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;height:58px;font-size:.68rem;color:var(--dim2)}
+.tabbar a.on{color:var(--accent)}
+body{padding-bottom:calc(78px + var(--safe-b))}
+
+@media (min-width:640px){
+  body{font-size:17.5px}
+  .card-list{gap:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="row">
+    <button class="icon-btn" id="tbBack" aria-label="رجوع"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <div class="brand" id="tbBrand"><span class="dot"></span><span>كورة ١٠١</span></div>
+    <div class="tb-title" id="tbTitle"></div>
+    <button class="icon-btn" id="tbSearch" aria-label="بحث"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<nav class="tabbar" id="tabbar">
+  <a href="#/" data-route=""><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 10v10h14V10"/></svg><span>الرئيسية</span></a>
+  <a href="#/g" data-route="g"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 016.5 3H20v16H6.5A2.5 2.5 0 004 21.5z"/><path d="M4 18.5V5.5"/></svg><span>القاموس</span></a>
+  <a href="#/pick" data-route="pick"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg><span>فريقك</span></a>
+  <a href="#/starters" data-route="starters"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>الكلام</span></a>
+</nav>
+
+<script>/* القسم ١ و ٢ */
+window.C = window.C || {};
+C.sections = C.sections || [];
+
+C.sections.push({
+  id: 'rules', num: '٠١', title: 'قوانين اللعبة',
+  tagline: 'اللي بيحصل في الملعب وليه الحكم بيصفّر',
+  desc: 'من التسلل للكارت الأحمر، من غير كلام معقد. لو فهمت القسم ده، تقدر تتفرج على أي ماتش وتفهم ٩٠٪ من اللي بيحصل.',
+  lessons: [
+    {
+      title: 'الماتش بيمشي إزاي',
+      lead: '٩٠ دقيقة، شوطين، وحكم واحد بيحكم بالكورة والوقت.',
+      blocks: [
+        { t: 'p', x: 'كل فريق بينزل ١١ لاعب: حارس + ١٠ لاعبين. الملعب مستطيل، وكل فريق بيدافع عن مرمى، وبيحاول يجيب جول في مرمى التاني. الفريق اللي يجيب جولات أكتر هو اللي بيكسب.' },
+        { t: 'h', x: 'الوقت' },
+        { t: 'p', x: 'الماتش شوطين، كل شوط ٤٥ دقيقة. بينهم استراحة قصيرة (١٥ دقيقة عادةً). الحكم هو اللي بيحسب الوقت مش الساعة اللي على الشاشة.' },
+        { t: 'p', x: 'في آخر كل شوط الحكم بيضيف دقايق زيادة. اسمه «الوقت بدل الضائع» أو «الوقت المحتسب». ده مش وقت كامل زيادة، ده تعويض عن الوقت اللي ضاع في التبديلات والإصابات والاحتفالات. عشان كده ممكن تلاقي الشوط الأول خلص في الدقيقة ٤٧.' },
+        { t: 'tip', x: 'لو سمعت «+٤» جنب الدقيقة، معناها إن الحكم ضاف ٤ دقايق على الشوط. الماتش ما بيخلصش غير لما الحكم يصفّر.' },
+        { t: 'h', x: 'لو الماتش لازم يتحسم' },
+        { t: 'p', x: 'في بطولات كتير (زي خروج المغلوب) التعادل مش مقبول. ساعتها بيلعبوا وقت إضافي: شوطين × ١٥ دقيقة. لو لسه متعادلين، بيوصلوا لركلات الترجيح: كل فريق بياخد ٥ ركلات من نقطة الجزاء، واللي يسجل أكتر بيكسب.' },
+        { t: 'p', x: 'ركلات الترجيح مش جزء من الماتش، عشان كده الجول اللي فيها ما بيتحسبش في إحصائيات اللاعب.' },
+        { t: 'ex', x: 'في الدوري، التعادل بيدّي كل فريق نقطة، ومفيش وقت إضافي ولا ترجيح. في الكؤوس، لازم واحد يكسب.' }
+      ]
+    },
+    {
+      title: 'التسلل: الحتة اللي بتلخبط الكل',
+      lead: 'مش كل ما اللاعب يبقى قدام المدافعين يبقى متسلل. فيه ٣ شروط لازم يتحققوا مع بعض.',
+      blocks: [
+        { t: 'p', x: 'التسلل مش جريمة في حد ذاته. اللاعب ممكن يبقى واقف في مكان «متسلل» وده عادي جدًا، وما بيتحسبش تسلل غير لو استلم الكورة في الحالة دي أو أثر في اللعب.' },
+        { t: 'h', x: 'إمتى اللاعب يبقى في وضع تسلل؟' },
+        { t: 'ul', items: [
+          'لازم يبقى في نص ملعب الخصم (مش نص ملعبه هو).',
+          'ولازم يبقى أقرب لمرمى الخصم من الكورة.',
+          'ولازم يبقى أقرب لمرمى الخصم من تاني آخر مدافع (آخر مدافع + الحارس).'
+        ] },
+        { t: 'p', x: 'الحسبة كلها بتتعمل في اللحظة اللي زميله بيبعت فيها الكورة، مش بعدها. لو اللاعب كان ورا المدافع وقت التمريرة وجرى قدامه بعدين، مش متسلل.' },
+        { t: 'p', x: 'الإيد والدراع ما بيتحسبوش في تحديد المكان. اللي بيتحسب الراس والجسم والرِجل.' },
+        { t: 'h', x: 'إمتى ماينفعش يكون متسلل أصلاً؟' },
+        { t: 'ul', items: [
+          'لو الكورة جاتله من رمية تماس أو ركنية أو ركلة مرمى.',
+          'لو كان في نص ملعبه.',
+          'لو الكورة جاتله من لاعب من الفريق التاني (مش تمريرة زميل).'
+        ] },
+        { t: 'tip', x: 'في الماتشات اللي فيها VAR، الحكم بيستنى شوية قبل ما يعلن التسلل عشان لو جول اتلغى بسبب تسلل بمليمترات، القرار يبقى مبني على خط مرسوم على الصورة.' },
+        { t: 'ex', x: 'مهاجم واقف ورا المدافعين، وزميله بيبعتله بينية. لو وقت التمريرة كان قدام آخر مدافع → متسلل لما يلمس الكورة. لو كان ورا المدافع وسرعته خدته → مفيش تسلل.' }
+      ]
+    },
+    {
+      title: 'الأخطاء والكروت',
+      lead: 'الحكم بيوقف اللعب لما حد يخالف القانون، وبعدين بيقرر: كارت ولا لأ.',
+      blocks: [
+        { t: 'p', x: '«الخطأ» يعني إن لاعب عمل حاجة ضد القانون على لاعب من الفريق التاني: عرقلة، دفع، شد القميص، رفس، ضرب، أو لمس الكورة بالإيد بشكل مخالف. الحكم بيدي الفريق المتضرر ركلة حرة من مكان الخطأ.' },
+        { t: 'h', x: 'الكارت الأصفر' },
+        { t: 'p', x: 'تحذير. بيتاخد على حاجات زي: اللعب الخشن المتكرر، إعاقة هجمة واعدة، الاعتراض على الحكم بشكل زيادة، تأخير اللعب، خلع القميص في الاحتفال، أو الدخول في مشادة.' },
+        { t: 'h', x: 'الكارت الأحمر' },
+        { t: 'p', x: 'طرد. اللاعب بيخرج من الملعب وفريقه بيكمل بـ ١٠ لاعبين، وما ينفعش حد ياخد مكانه. بيتاخد على: خطأ عنيف جدًا بيعرّض سلامة الخصم للخطر، إهانة أو بصق، إيد متعمدة بتمنع جول، أو منع هجمة واضحة على المرمى.' },
+        { t: 'p', x: 'كمان: لاعب واخد كارت أصفر تاني في نفس الماتش = طرد فورًا. ده أشهر حاجة في الكورة: «الأصفر التاني».' },
+        { t: 'tip', x: 'الكروت بتتسجل. اللاعب اللي بياخد كروت صفرا في ماتشات مختلفة ممكن يتوقف عن ماتش أو أكتر حسب قانون البطولة.' },
+        { t: 'h', x: 'ركلة حرة مباشرة وغير مباشرة' },
+        { t: 'p', x: 'المباشرة ممكن تسجل منها جول على طول. غير المباشرة لازم الكورة تلمس لاعب تاني قبل ما تدخل المرمى (زي ركلة رجوع للحارس بالإيد).' }
+      ]
+    },
+    {
+      title: 'ركلة الجزاء',
+      lead: 'أشهر لحظة في الكورة: لاعب واقف قدام الحارس من ١١ متر.',
+      blocks: [
+        { t: 'p', x: 'منطقة الجزاء هي المستطيل الكبير اللي قدام كل مرمى. لو حصل خطأ من الفريق المدافع جوه المنطقة دي على لاعب من الفريق المهاجم، الحكم بيدي ركلة جزاء من نقطة على بعد ١١ متر من المرمى.' },
+        { t: 'h', x: 'قواعد الركلة' },
+        { t: 'ul', items: [
+          'كل اللاعبين التانيين لازم يبقوا بره المنطقة وقوسها وقت الركلة.',
+          'الحارس لازم يبقى واقف على خط المرمى، ويفضل جزء من رجله على الخط لحد ما الكورة تتضرب.',
+          'اللاعب اللي بيضرب لازم يضرب الكورة لقدام، مش يمررها لنفسه.',
+          'لو الكورة دخلت، جول. لو الحارس صدّها، اللعب بيكمل عادي.'
+        ] },
+        { t: 'p', x: 'لو لاعب دخل المنطقة بدري والركلة دخلت، الحكم ممكن يأمر بإعادتها. لو الحارس اتحرك بدري وصدّها، بتتعاد.' },
+        { t: 'tip', x: 'ركلة الجزاء مش مضمونة. نسبة التسجيل عالية بس الحارس بيكسب أحيانًا، والضغط النفسي جزء من اللعبة. عشان كده الناس بتتنرفز منها.' }
+      ]
+    },
+    {
+      title: 'VAR: الحكم اللي بيشوف التليفزيون',
+      lead: 'مش حكم تاني بيحكم الماتش، ده فريق بيراجع قرارات الحكم في ٤ حالات بس.',
+      blocks: [
+        { t: 'p', x: 'VAR اختصار «حكم الفيديو المساعد». فريق في غرفة بيتفرج على الكاميرات وبيكلم الحكم في الإذن. الهدف إنه يمنع الأخطاء الواضحة، مش إنه يدير الماتش.' },
+        { t: 'h', x: 'الحالات الأربعة اللي بيتدخل فيها' },
+        { t: 'ul', items: [
+          'جول أو مش جول.',
+          'ركلة جزاء أو مش ركلة جزاء.',
+          'كارت أحمر مباشر.',
+          'غلط في هوية اللاعب اللي أخد الكارت.'
+        ] },
+        { t: 'p', x: 'مش بيتدخل في كروت صفرا عادية، ولا في رمية تماس، ولا في ركنية. ومش بيعيد النظر في كل لمسة.' },
+        { t: 'h', x: 'إمتى بيغيّر قرار؟' },
+        { t: 'p', x: 'لو في «خطأ واضح» أو «حالة خطيرة اتلغت». مش لو القرار مسألة رأي. عشان كده ساعات بيسيبوا القرار زي ما هو، وساعات الحكم بيروح يشوف الشاشة بنفسه.' },
+        { t: 'tip', x: 'لو شفت الحكم بيحط إيده على ودنّه، ده بيتكلم مع غرفة الفيديو. لو رسم مستطيل في الهوا، ده بيقول «الشاشة» عشان يروح يشوف بنفسه.' }
+      ]
+    },
+    {
+      title: 'الكورة بترجع في اللعب إزاي',
+      lead: 'خمس طرق بس، وكل واحدة ليها شكل واضح.',
+      blocks: [
+        { t: 'h', x: 'رمية التماس' },
+        { t: 'p', x: 'لما الكورة تخرج من الجنب. اللاعب بيرميها بإيديه من فوق راسه، والفريق التاني مش بياخد حاجة. مفيش تسلل من رمية التماس.' },
+        { t: 'h', x: 'ركلة المرمى' },
+        { t: 'p', x: 'لما الكورة تخرج من خط المرمى وآخر من لمسها لاعب من الفريق المهاجم. الحارس بيبدأ اللعب من منطقة المرمى الصغيرة.' },
+        { t: 'h', x: 'الركنية' },
+        { t: 'p', x: 'لما الكورة تخرج من خط المرمى وآخر من لمسها لاعب من الفريق المدافع. الكورة بتتحط في القوس، والفرق بتطلع راسها في المنطقة.' },
+        { t: 'h', x: 'الركلة الحرة' },
+        { t: 'p', x: 'بعد خطأ. لو كانت جوه منطقة الجزاء للفريق اللي عمل الخطأ، بتبقى ركلة جزاء.' },
+        { t: 'h', x: 'إسقاط الكورة' },
+        { t: 'p', x: 'لما اللعب يتوقف لحاجة مش خطأ (إصابة، تدخل غريب، الكورة تلمس الحكم). الحكم بيرجع الكورة للفريق اللي كان معاه الكورة، والفرق التانية بترجع مسافة ٤ متر.' }
+      ]
+    },
+    {
+      title: 'إزاي الماتش والبطولة بتتحسم',
+      lead: 'النقاط في الدوري، وخروج المغلوب في الكؤوس. الفرق بينهم بيفسّر نص كلام الناس.',
+      blocks: [
+        { t: 'h', x: 'الدوري' },
+        { t: 'p', x: 'كل الفرق بتلعب مع بعض، ذهاب وعودة. الفوز = ٣ نقاط، التعادل = نقطة، الخسارة = صفر. اللي معاه نقاط أكتر في الآخر بيكسب البطولة.' },
+        { t: 'p', x: 'عشان كده في الدوري التعادل مش كارثة، وأحيانًا فريق «يضمن» التعادل. وفي الكؤوس التعادل معناه إنك لازم تلعب وقت إضافي.' },
+        { t: 'h', x: 'خروج المغلوب' },
+        { t: 'p', x: 'ماتشين: واحد في ملعب كل فريق (ذهاب وعودة). مجموع الجولات في الماتشين هو اللي بيحدد مين يكمل. لو التعادل مستمر، وقت إضافي، وبعدين ترجيح.' },
+        { t: 'p', x: 'قاعدة «هدف الأرض» كانت بتخلي الجول اللي بره البيت يساوي أكتر لو التعادل. أوروبا شالتها سنة ٢٠٢١، وأفريقيا لسه بتستخدمها في بعض الأدوار. لو سمعت حد بيتكلم عنها، ده المقصود.' },
+        { t: 'h', x: 'المجموعات' },
+        { t: 'p', x: 'في البطولات الكبيرة الفرق بتتقسم مجموعات، كل مجموعة بتلعب دوري صغير، وأول واحد أو اتنين بيكملوا للأدوار اللي بعدها. النقاط هي الفيصل.' },
+        { t: 'tip', x: 'لو حد قال «ماتش الست نقاط»، قصده ماتش بين فريقين قريبين في الترتيب: لو كسبت مش بس بتاخد ٣، ده بتاخدهم من منافسك.' }
+      ]
+    }
+  ]
+});
+
+C.sections.push({
+  id: 'positions', num: '٠٢', title: 'المراكز في الملعب',
+  tagline: 'مين بيعمل إيه، وإزاي تعرف اللاعب الكويس',
+  desc: 'الملعب بيتقسم لخطوط، وكل خط فيه أدوار مختلفة. اللي هيفهم ده هيبقى قادر يتكلم عن أي ماتش بثقة.',
+  lessons: [
+    {
+      title: 'الملعب بيتقسم إزاي',
+      lead: 'دفاع، وسط، هجوم. والأرقام اللي بتسمعها هي ترتيب اللاعبين من ورا لقدام.',
+      blocks: [
+        { t: 'p', x: 'لما تسمع «٤-٣-٣»، ده مش كلام فاضي: ٤ مدافعين، ٣ في الوسط، ٣ في الهجوم. الرقم الأول دايمًا من ناحية الدفاع.' },
+        { t: 'p', x: 'أرقام القمصان الكلاسيكية بقت دليل سريع: ١ للحارس، ٢ و٣ للظهيرين، ٤ و٥ لقلوب الدفاع، ٦ للوسط المدافع، ٨ للوسط، ١٠ لصانع الألعاب، ٧ و١١ للأجنحة، ٩ للمهاجم.' },
+        { t: 'tip', x: 'الأرقام دي مش قانون، بس معظم الناس بتتكلم بيها. لو حد قال «الستة بتاعهم جامد»، قصده لاعب الوسط المدافع.' }
+      ]
+    },
+    {
+      title: 'حارس المرمى',
+      lead: 'آخر خط دفاع وأول بداية هجمة.',
+      blocks: [
+        { t: 'p', x: 'الحارس هو اللاعب الوحيد اللي مسموح له يمسك الكورة بإيده، وجوه منطقة الجزاء بتاعته بس.' },
+        { t: 'h', x: 'بيعمل إيه؟' },
+        { t: 'ul', items: [
+          'بيتصدى للكرات: رد فعل سريع، طلعة صح، وقراءة مكان الكورة.',
+          'بيتحكم في منطقة الجزاء: بيطلع ياخد الكرات العرضية، وبينظّم المدافعين.',
+          'بيبدأ الهجمة: التمريرة القصيرة من الحارس بقت جزء أساسي من لعب الفرق الكبيرة.',
+          'بيبقى «قائد من ورا»: بيشوف الملعب كله قدامه وبيصرخ في المدافعين.'
+        ] },
+        { t: 'p', x: 'اللي بيفرّق بين حارس وحارس: الثبات (قليل الأخطاء) والقرارات تحت الضغط، مش التصديات الجميلة بس.' },
+        { t: 'ex', x: 'حارس بيطلع غلط في كرة عرضية ويسيب مرماه فاضي = جول سهل. عشان كده المدربين بيقدّروا الحارس الهادي.' }
+      ]
+    },
+    {
+      title: 'خط الدفاع: قلوب الدفاع والظهيرين',
+      lead: 'مش دور واحد. فيه اللي بيحمي المنطقة، وفيه اللي بيطلع يهاجم.',
+      blocks: [
+        { t: 'h', x: 'قلب الدفاع (٤ و٥)' },
+        { t: 'p', x: 'واقف في النص قدام مرماه. شغله: يمنع المهاجمين، يطلع في الكرات الثابتة يضرب راسه، ويغطي زميله لو خرج. بيتقاس بالتدخلات الصح، والتمركز، والكرات الهوائية.' },
+        { t: 'p', x: 'فيه نوعين: قلب دفاع «قوي وجسدي» بيكسب كل كرة، وقلب دفاع «بيلعب» بيعرف يطلع بالكورة ويبني من ورا. الفريق المحترم محتاج الاتنين.' },
+        { t: 'h', x: 'الظهير (٢ و٣)' },
+        { t: 'p', x: 'على الجناب. بيدافع ضد الأجنحة، وبيطلع يهاجم ويبعت عرضيات. الظهير الحديث لازم يجري طول الماتش ويعمل الاتنين.' },
+        { t: 'p', x: '«ظهير جناح» يعني ظهير بيطلع يهاجم كأنه جناح. لما بيعمل كده، وسط الفريق لازم يغطي مكانه.' },
+        { t: 'tip', x: 'لو فريق بيلعب بظهيرين بيطلعوا كتير، هتلاقي مساحات وراهم. ده مكان الهجمات المرتدة.' }
+      ]
+    },
+    {
+      title: 'الوسط: ٦ و ٨ و ١٠',
+      lead: 'الوسط هو اللي بيحدد الفريق بيلعب إزاي. فيه ٣ أدوار مختلفة.',
+      blocks: [
+        { t: 'h', x: 'الوسط المدافع (٦)' },
+        { t: 'p', x: 'قاعد قدام الدفاع. بيقطع الكور، بيغطي المساحات، وبيوصل الكورة من الدفاع للهجوم. اللي مش بيتشاف في الإحصائيات، بس من غيره الفريق بيتلخبط.' },
+        { t: 'h', x: 'الوسط الشامل (٨)' },
+        { t: 'p', x: 'بوكس تو بوكس: من منطقة جزاه لمنطقة جزاهم. بيدافع ويهاجم، وبيدخل المنطقة ياخد جولات. ده اللاعب اللي بيحرّك الفريق بطاقته.' },
+        { t: 'h', x: 'صانع الألعاب (١٠)' },
+        { t: 'p', x: 'بين الخطوط، ما بين وسط الخصم ودفاعه. بيبعت التمريرات اللي بتفتح الدفاع، وبيصنع جولات. نادرًا ما بيدافع كتير، بس لما بيبقى في يومه الفريق كله بيلعب أحسن.' },
+        { t: 'p', x: 'في الكورة الحديثة الرقم ١٠ الكلاسيكي بقى أقل، وكتير من الفرق بتوزّع الصناعة على الأجنحة والظهيرين.' },
+        { t: 'ex', x: 'لما تسمع «الفريق بيعاني في الوسط»، يعني الخصم بيكسب الكور التانية أكتر، والخطوط مش مترابطة.' }
+      ]
+    },
+    {
+      title: 'الهجوم: الجناح والمهاجم',
+      lead: 'اللي بيسجل، واللي بيصنع المساحة.',
+      blocks: [
+        { t: 'h', x: 'الجناح (٧ و١١)' },
+        { t: 'p', x: 'على الجناب، بيواجه الظهير واحد ضد واحد. بيقطع لجوه أو بيبعت عرضية. الجناح السريع بيفتح مساحات، والجناح اللي بيلعب على رجله العكسية بيدخل ويسدد.' },
+        { t: 'h', x: 'المهاجم الصريح (٩)' },
+        { t: 'p', x: 'آخر واحد في الخط. شغله يستقبل وياخد جولات. بيتقاس بالجولات، وبحركة «الظل» بتاعته: بيسحب مدافع معاه عشان زميله ياخد مساحة.' },
+        { t: 'p', x: 'فيه مهاجم «هدف» (لمسة واحدة وجول)، ومهاجم «مشارك» (بينزل يستلم ويوزع).' },
+        { t: 'h', x: 'المهاجم الوهمي' },
+        { t: 'p', x: 'مهاجم بينزل للوسط بدل ما يقف قدام الدفاع. بيخرب تمركز المدافعين ويخلي الأجنحة تدخل مكانه. ده أسلوب مش مركز.' },
+        { t: 'tip', x: 'لما فريق بيلعب من غير مهاجم صريح، متستغربش: ده اختيار تكتيكي عشان يعمل مشكلة لدفاع الخصم.' }
+      ]
+    },
+    {
+      title: 'إزاي تعرف اللاعب الكبير',
+      lead: 'الناس بتتكلم بالأرقام، بس فيه حاجات مش بتظهر في الأرقام.',
+      blocks: [
+        { t: 'p', x: 'في إحصائيات بقت مشهورة، ولازم تعرفها عشان تفهم التحليل:' },
+        { t: 'ul', items: [
+          'الجولات المتوقعة (xG): قيمة احتمالية لكل تسديدة. تسديدة من جوه المنطقة بتيجي xG عالي، وتسديدة من بره بتيجي منخفض.',
+          'الصناعة المتوقعة (xA): نفس الفكرة للتمريرة اللي بتوصل لزميله في وضع تسديد.',
+          'التمريرات المفتاحية: تمريرة بتخلي زميل في وضع تسديد.',
+          'التدخلات الناجحة: مش كل تدخل حلو؛ التدخل اللي بيوقف هجمة فعلاً هو المهم.'
+        ] },
+        { t: 'p', x: 'اللي مش في الأرقام: التمركز، القرار في اللحظة الصح، القيادة، والثبات في الماتشات الكبيرة. عشان كده ناس كتير بتفضل لاعب «مش بيلمع» بس من غيره الفريق بيخسر.' },
+        { t: 'tip', x: 'لو حد قال «اللاعب ده عنده xG ١٥ في الموسم»، يعني المفروض يجيب حوالي ١٥ جول من التسديدات اللي خدها. لو جاب ٢٠ يبقى استثنائي، لو جاب ٨ يبقى ضيّع كتير.' }
+      ]
+    }
+  ]
+});
+
+/* القسم ٣ و ٤ */
+C.sections.push({
+  id: 'tactics', num: '٠٣', title: 'الخطط والأساليب',
+  tagline: 'إزاي تعرف الفريق بيلعب إيه من أول ٥ دقايق',
+  desc: 'التشكيل هو الشكل، والأسلوب هو الطريقة. الاتنين هتشوفهم بعينك على الشاشة من غير ما حد يقولك.',
+  lessons: [
+    {
+      title: 'التشكيل إيه أصلاً؟',
+      lead: 'رسم ثابت في الأول، وبعدين بيتحرك مع الماتش.',
+      blocks: [
+        { t: 'p', x: 'التشكيل هو طريقة توزيع اللاعبين على الملعب قبل صافرة البداية. بيتكتب بأرقام من ورا لقدام: ٤-٣-٣ يعني ٤ مدافعين، ٣ وسط، ٣ هجوم.' },
+        { t: 'p', x: 'المهم تفهم حاجة: التشكيل ورق، واللعب الحقيقي بيتحرك. نفس التشكيل ممكن فريقين يلعبوه بطريقتين مختلفين تمامًا، واحد هجومي وواحد دفاعي.' },
+        { t: 'tip', x: 'لما تشوف الفريقين واقفين قبل الركلة، عدّ اللاعبين في كل خط. ده التشكيل. أول ما الماتش يبدأ، شوف مين بيطلع ومين بيثبت.' }
+      ]
+    },
+    {
+      title: '٤-٣-٣',
+      lead: 'أشهر تشكيل في الكورة الحديثة، وأكتر واحد بيتكلم عنه المحللين.',
+      blocks: [
+        { t: 'p', x: '٤ مدافعين، ٣ في الوسط (واحد مدافع واتنين بيلعبوا قدامه)، و٣ في الهجوم: جناح يمين، مهاجم، جناح شمال.' },
+        { t: 'h', x: 'هتشوفه إزاي على الشاشة؟' },
+        { t: 'ul', items: [
+          'الجناحين عريضين جدًا، وبيبقوا على خط المدافعين في العرض.',
+          'الظهيرين بيطلعوا، والوسط المدافع بيرجع يغطي مكانهم.',
+          'الوسط بقى ٣، فممكن الفريق يضغط عالي ويستحوذ.'
+        ] },
+        { t: 'p', x: 'قوته: عرض الملعب، ضغط عالي، وكتير من اللاعبين في الثلث الأخير. ضعفه: المساحة ورا الظهيرين لو رجعوا متأخر.' }
+      ]
+    },
+    {
+      title: '٤-٤-٢ و ٤-٢-٣-١',
+      lead: 'الاتنين بيدّوا توازن أكتر، وبيعتمدوا على شكل الفريق.',
+      blocks: [
+        { t: 'h', x: '٤-٤-٢' },
+        { t: 'p', x: 'خطين من ٤. ده التشكيل الكلاسيكي: دفاع منظم، ووسط بيتحرك كوحدة. قوته إنه بيسدّ النص والجناب، وبيخلي الفريق صعب يتغلب عليه.' },
+        { t: 'p', x: 'ضعفه إن المهاجمين ممكن يبقوا معزولين لو الوسط بعيد عنهم. الفرق اللي بتلعبه بتعتمد على عرضيات أو هجمات مرتدة.' },
+        { t: 'h', x: '٤-٢-٣-١' },
+        { t: 'p', x: '٤ دفاع، اتنين وسط مدافعين، ٣ قدامهم (جناحين وصانع ألعاب)، ومهاجم واحد. ده التشكيل اللي بيبني على «الرقم ١٠» وبيغطي ظهر الظهيرين بالاتنين اللي في الوسط.' },
+        { t: 'tip', x: 'لو فريق بيلعب ٤-٢-٣-١ وبيضغط عالي، هتلاقي الـ٣ اللي قدام الوسط واقفين قريبين من دفاع الخصم. لو بيدافع، هتلاقيهم رجعوا يعملوا خطين من ٤.' }
+      ]
+    },
+    {
+      title: '٣-٥-٢ والدفاع الخماسي',
+      lead: '٣ قلوب دفاع، وظهيرين بيبقوا أجنحة. مرن جدًا.',
+      blocks: [
+        { t: 'p', x: '٣ مدافعين في النص، واتنين على الجناب بيلعبوا كأجنحة (يطلعوا ويرجعوا)، و٣ في الوسط، واتنين في الهجوم.' },
+        { t: 'p', x: 'لما الفريق بيدافع، الأجنحة بترجع فتبقى ٥ في الدفاع. لما بيهاجم، الأجنحة بتطلع فتبقى ٣ في الدفاع بس.' },
+        { t: 'p', x: 'قوته: تغطية العرض بشكل ممتاز، وضغط على أجنحة الخصم. ضعفه: المساحة ورا الأجنحة لو مش رجعوا، والاعتماد على لياقة عالية جدًا.' },
+        { t: 'ex', x: 'لو شفت فريق بيدافع بـ٥ على خط واحد واتنين مهاجمين قدامهم لوحدهم، ده «دفاع خماسي» و«كتلة منخفضة».' }
+      ]
+    },
+    {
+      title: 'الأساليب: ضغط عالي، استحواذ، كتلة منخفضة',
+      lead: 'التشكيل شكل، والأسلوب هو اللي بيحدد الفريق بيشتغل إزاي.',
+      blocks: [
+        { t: 'h', x: 'الضغط العالي' },
+        { t: 'p', x: 'الفريق بيضغط على الخصم في ملعبه، قريب من مرماه، عشان ياخد الكورة في مكان خطير. محتاج لاعبين بيجروا كتير وبيغطوا المسافات مع بعض.' },
+        { t: 'p', x: 'هتشوفه إزاي: المهاجمين قريبين من مدافعي الخصم وقت بناء اللعب، والفرق كلها متقدمة. لو الضغط اتفك، فيه مساحة كبيرة ورا الفريق.' },
+        { t: 'h', x: 'الاستحواذ' },
+        { t: 'p', x: 'الفريق بيحتفظ بالكورة وبيحرّك الخصم بتمريرات لحد ما تفتح ثغرة. مش معناه لعب بطيء: الاستحواذ الناجح بيبقى فيه تحويل سريع للحتة اللي فيها مساحة.' },
+        { t: 'h', x: 'الكتلة المنخفضة' },
+        { t: 'p', x: 'الفريق بيرجع ورا ويسيب الخصم يمسك الكورة، ويقفل المساحات في النص. بيستنى غلطة أو هجمة مرتدة.' },
+        { t: 'tip', x: 'الكتلة المنخفضة مش «فريق ضعيف». أحيانًا تكون خطة مقصودة ضد فريق أقوى، وبتحتاج انضباط رهيب.' }
+      ]
+    },
+    {
+      title: 'الهجمة المرتدة والكرات الطويلة واللعب بين الخطوط',
+      lead: 'تلات أدوات بتسمعها كل ماتش.',
+      blocks: [
+        { t: 'h', x: 'الهجمة المرتدة' },
+        { t: 'p', x: 'لما الفريق ياخد الكورة وهو بيدافع، وبيطلع بسرعة في المساحة اللي سابها الخصم. بتحتاج لاعبين سريعين وقرار سريع.' },
+        { t: 'h', x: 'الكرات الطويلة' },
+        { t: 'p', x: 'تمريرة طويلة من الدفاع أو الوسط لمهاجم. بتستخدم لو الخصم بيضغط عالي، أو لو المهاجم قوي في الهوا.' },
+        { t: 'h', x: 'اللعب بين الخطوط' },
+        { t: 'p', x: 'تمريرة لصانع ألعاب واقف ما بين وسط الخصم ودفاعه. أخطر مكان في الملعب، وأصعب مكان توصل له.' },
+        { t: 'h', x: 'إزاي تعرف الأسلوب بسرعة؟' },
+        { t: 'ul', items: [
+          'الفريق اللي بيمسك الكورة أكتر ويضغط عالي = استحواذ وضغط.',
+          'الفريق اللي بيرجع كله ورا ويسيبك تلعب = كتلة منخفضة.',
+          'الفريق اللي بيطلع بسرعة بعد ما يقطع الكورة = هجمة مرتدة.'
+        ] }
+      ]
+    }
+  ]
+});
+
+C.sections.push({
+  id: 'comps', num: '٠٤', title: 'البطولات',
+  tagline: 'كل بطولة شكلها إيه، وليه الناس مهتمة بيها',
+  desc: 'الدوري غير الكأس، وأفريقيا غير أوروبا. هنا تعرف كل بطولة بتتلعب إزاي وليه ليها وزن.',
+  lessons: [
+    {
+      title: 'الدوري المصري',
+      lead: 'البطولة اللي بيبدأ منها كل حاجة في مصر.',
+      blocks: [
+        { t: 'p', x: 'الدوري المصري الممتاز هو أعلى دوري في مصر، وبيتنظم من الاتحاد المصري لكرة القدم. بيتلعب بنظام الدوري: كل فريق بيلعب مع كل فريق مرتين، ذهاب وعودة، واللي معاه نقاط أكتر في الآخر يبقى البطل.' },
+        { t: 'p', x: 'آخر الفرق في الترتيب بتهبط للدرجة التانية، وأول الفرق بتتأهل لدوري أبطال أفريقيا والكونفدرالية.' },
+        { t: 'p', x: 'الناس بتهتم بيه لأنه أطول وأصعب من الكؤوس: ٣٠+ ماتش، والبطولة بتتحسم على مدار شهور. الأهلي هو صاحب الرقم القياسي في عدد الألقاب، والزمالك تاني أكتر فريق.' },
+        { t: 'tip', x: 'لما تسمع «الدوري بيتحسم في آخر جولة»، يعني الفرق قريبة في النقاط لدرجة إن ماتش واحد بيغيّر البطل.' }
+      ]
+    },
+    {
+      title: 'كأس مصر والسوبر',
+      lead: 'خروج المغلوب: غلطة واحدة وتخرج.',
+      blocks: [
+        { t: 'p', x: 'كأس مصر بطولة خروج مغلوب بين فرق من كل الدرجات. ماتش واحد، ولو التعادل بيتم اللجوء للوقت الإضافي والترجيح.' },
+        { t: 'p', x: 'السوبر المصري ماتش بين بطل الدوري وبطل الكأس (وأحيانًا أطراف تانية). ماتش واحد بيحدد مين يبدأ الموسم بلقب.' },
+        { t: 'p', x: 'الكؤوس هي مكان المفاجآت: فريق من درجة أقل بيكسب فريق كبير، والجمهور بيعشقها عشان كده.' }
+      ]
+    },
+    {
+      title: 'دوري أبطال أفريقيا والكونفدرالية',
+      lead: 'بطولة الأندية الأقوى في القارة، واللي بعدها.',
+      blocks: [
+        { t: 'p', x: 'دوري أبطال أفريقيا هو أهم بطولة أندية في القارة، وبيتنظم من الكاف. الأندية بتتأهل من دورياتها، وبتلعب أدوار تمهيدية، وبعدها دور مجموعات من ١٦ فريق في ٤ مجموعات، أول اتنين من كل مجموعة بيكملوا لربع النهائي.' },
+        { t: 'p', x: 'من ربع النهائي بتبقى ماتشات ذهاب وعودة. البطولة هي أكبر مصدر فخر للأندية الأفريقية، وليها جو خاص في مصر.' },
+        { t: 'p', x: 'كأس الكونفدرالية هي البطولة التانية في أفريقيا، وبيشارك فيها فرق أقل في الترتيب من دورياتها. مستوى أقل من الأبطال، بس فرصة لأندية كتير تعمل اسم.' },
+        { t: 'p', x: 'الأهلي هو الأكتر تتويجًا بدوري الأبطال (١٢ لقب)، والزمالك عنده ٥ ألقاب. وبيراميدز كسب البطولة لأول مرة في تاريخه سنة ٢٠٢٥.' },
+        { t: 'tip', x: 'في أفريقيا قاعدة «هدف الأرض» لسه بتستخدم في بعض الأدوار، عشان كده ساعات فريق بيتأهل وهو متعادل، لأن جولاته بره بيته أكتر.' }
+      ]
+    },
+    {
+      title: 'دوري أبطال أوروبا',
+      lead: 'أقوى بطولة أندية في العالم، وشكلها اتغيّر.',
+      blocks: [
+        { t: 'p', x: 'أوروبا كانت بتلعب ٨ مجموعات من ٤، ومن سنة ٢٠٢٤ بقى الشكل مختلف: ٣٦ فريق في «دوري واحد» كبير، كل فريق بيلعب ٨ ماتشات ضد ٨ فرق مختلفة (٤ في ملعبه و٤ بره).' },
+        { t: 'ul', items: [
+          'أول ٨ فرق في الترتيب: بيتأهلوا على طول لدور الـ١٦.',
+          'من ٩ لـ٢٤: بيلعبوا ملحق ذهاب وعودة، والفايزين بيكملوا لدور الـ١٦.',
+          'من ٢٥ لـ٣٦: بيخرجوا من البطولة.'
+        ] },
+        { t: 'p', x: 'بعد كده الأدوار كلها خروج مغلوب، ذهاب وعودة، والنهائي ماتش واحد.' },
+        { t: 'p', x: 'ليه مهمة؟ لأنها بتجمع أفضل اللاعبين والمدربين في العالم، وليها فلوس وإعلام أكثر من أي بطولة تانية. معظم الناس اللي بتشجع فريق أوروبي، بتحلم بالبطولة دي.' },
+        { t: 'tip', x: 'لو سمعت «الدوري الأوروبي»، ده مش دوري بل بطولة تانية أقل من الأبطال. دوري المؤتمر الأوروبي هو التالت.' }
+      ]
+    },
+    {
+      title: 'كأس العالم',
+      lead: 'كل ٤ سنين، ومنتخبات مش أندية.',
+      blocks: [
+        { t: 'p', x: 'كأس العالم بتنظمها الفيفا كل ٤ سنين، وفيها منتخبات الدول. النسخة الأخيرة اتلعب فيها ٤٨ منتخب (بدل ٣٢)، مقسمين ١٢ مجموعة من ٤ فرق.' },
+        { t: 'p', x: 'أول اتنين من كل مجموعة بيتأهلوا، ومعاهم أحسن ٨ فرق من أصحاب المركز التالت، فيكملوا ٣٢ فريق لدور الـ٣٢، وبعدها خروج مغلوب لحد النهائي.' },
+        { t: 'p', x: 'ليه مهمة؟ لأنها أكبر حدث رياضي في العالم، واللاعب اللي بيكسبها بيبقى في تاريخ بلده للأبد. مصر بتوصلها أحيانًا، وآخر مرة كانت ٢٠١٨.' }
+      ]
+    },
+    {
+      title: 'كأس أمم أفريقيا',
+      lead: 'أكبر بطولة منتخبات في القارة، وليها طعم مختلف.',
+      blocks: [
+        { t: 'p', x: 'كأس أمم أفريقيا بتنظمها الكاف كل سنتين. ٢٤ منتخب بيتقسموا ٦ مجموعات من ٤، وأول اتنين من كل مجموعة بيكملوا، ومعاهم أحسن ٤ فرق من أصحاب المركز التالت، لدور الـ١٦.' },
+        { t: 'p', x: 'مصر هي الأكتر تتويجًا بالبطولة (٧ مرات). البطولة بتحصل في بداية السنة أو وسطها حسب النسخة، وبتوقف الدوريات الأوروبية اللي فيها لاعبين أفارقة.' },
+        { t: 'tip', x: 'بطولة أفريقيا مختلفة: الجمهور قريب، الأجواء مشحونة، والفرق بتحارب على كل كورة. ناس كتير بتفضّلها على اليورو عشان الحماس.' }
+      ]
+    },
+    {
+      title: 'اليورو والدوري الإنجليزي',
+      lead: 'الاتنين اللي بيشوفهم المصريين أكتر من أي حاجة.',
+      blocks: [
+        { t: 'p', x: 'اليورو بطولة منتخبات أوروبا كل ٤ سنين: ٢٤ منتخب في ٦ مجموعات، وأول اتنين + أحسن ٤ فرق من المركز التالت لدور الـ١٦. مستوى فني عالي جدًا، وليها جمهور كبير في مصر.' },
+        { t: 'p', x: 'الدوري الإنجليزي الممتاز (البريميرليج) هو الدوري الأوروبي اللي المصريين بيتفرجوا عليه أكتر: أقوى دوري في العالم من ناحية الجمهور والفلوس والمنافسة. ٢٠ فريق، وكل فريق بيلعب ٣٨ ماتش.' },
+        { t: 'p', x: 'فيه كمان الليجا الإسبانية (ريال مدريد وبرشلونة)، الكالتشيو الإيطالي، والبوندسليجا الألمانية، والليج ١ الفرنسية. كلهم دوريات أوروبية، وكل واحد ليه طعم.' },
+        { t: 'tip', x: 'لو عايز تبدأ تتابع كورة أوروبية، البريميرليج أسهل بداية: ماتشات كتير، تغطية عربية، ومستوى متقارب.' }
+      ]
+    }
+  ]
+});
+
+/* القسم ٥: الأندية */
+C.sections.push({
+  id: 'clubs', num: '٠٥', title: 'الأندية الكبيرة',
+  tagline: 'الأهلي والزمالك، وأندية العالم اللي بتسمع عنها',
+  desc: 'قبل ما تختار فريق، لازم تعرف تاريخ اللي قدامك. هنا حكاية كل نادي باختصار، وسمعته الحقيقية.',
+  lessons: [
+    {
+      title: 'الأهلي',
+      lead: 'أكتر نادي بيكسب في مصر وأفريقيا، وده سبب حب الناس ليه وسبب الضغط عليه.',
+      blocks: [
+        { t: 'p', x: 'النادي الأهلي اتأسس في ٢٤ أبريل ١٩٠٧ في القاهرة. اسمه معناه «الوطني»، ولونه الأحمر، وألقابه «القلعة الحمراء» و«الشياطين الحمر» و«المارد الأحمر».' },
+        { t: 'p', x: 'السمعة اللي بنى عليها مكانه: الفوز. الأهلي هو الأكتر تتويجًا في الدوري المصري، وعنده رقم قياسي في دوري أبطال أفريقيا بـ١٢ لقب. الكاف اختاره «نادي القرن الأفريقي» سنة ٢٠٠٠.' },
+        { t: 'p', x: 'هو معروف بثقافة الفوز: أي موسم من غير بطولة بيتحسب فشل. المدربين بيتغيروا بسرعة، واللاعبين بيتحاسبوا. ده اللي بيعمله هيبة، وده كمان اللي بيخلي الضغط عليه عالي جدًا.' },
+        { t: 'p', x: 'جمهوره أكبر جمهور في مصر، وليه ألتراس منظم. الناس اللي بتشجعه بتشجعه على «الهيبة»: النادي اللي دايمًا موجود في النهائيات.' },
+        { t: 'tip', x: 'زي أي نادي كبير، فيه ناس بتحبه وفيه ناس بتشوفه «مش محبوب» بسبب قوته. لو اخترته، هتسمع الكلام ده من الخصوم، وده جزء من الحكاية.' }
+      ]
+    },
+    {
+      title: 'الزمالك',
+      lead: 'القلعة البيضاء: نادي الفن والكؤوس، وأكتر نادي بياخد حب من غير ما يكسب كل حاجة.',
+      blocks: [
+        { t: 'p', x: 'نادي الزمالك اتأسس سنة ١٩١١، ومقره في القاهرة. لونه الأبيض، وأشهر ألقابه «القلعة البيضاء».' },
+        { t: 'p', x: 'الزمالك عنده ٥ ألقاب في دوري أبطال أفريقيا، و١٥ لقب في الدوري المصري (آخرها موسم ٢٠٢٥/٢٠٢٦). وسمعته مرتبطة بالكورة الجميلة: لاعبين بيلعبوا بفن، وأجيال كانت «مدرسة» في المهارة.' },
+        { t: 'p', x: 'تاريخه فيه كؤوس كتير، وفيه كمان فترات صعبة على مستوى الإدارة والفلوس. جمهوره بيعتبر ده جزء من هويته: النادي اللي بيكسب بإمكانيات أقل أحيانًا.' },
+        { t: 'p', x: 'الزمالك معروف كمان بجمهوره القريب من النادي، وبإحساس إنه «نادي العيلة» أكتر من نادي الشركة.' },
+        { t: 'tip', x: 'لو حد قال «الزمالك نادي فنانين»، ده مش تقليل، ده وصف للهوية: أسلوب لعب وأجيال مهارة.' }
+      ]
+    },
+    {
+      title: 'القمة: الأهلي ضد الزمالك',
+      lead: 'أشهر ديربي في أفريقيا، وممكن يقسم البيت نصين.',
+      blocks: [
+        { t: 'p', x: 'ماتش الأهلي والزمالك اسمه «القمة»، وهو أكبر ديربي في مصر وأفريقيا. الفريقين من القاهرة، والتنافس بينهم تاريخه أطول من أي بطولة.' },
+        { t: 'p', x: 'الماتش مش بس ٣ نقاط: فيه هيبة، وتاريخ، وحسابات قديمة. النتيجة بتفضل في دماغ الناس سنين، واللاعب اللي بيسجل في القمة بيبقى في الذاكرة.' },
+        { t: 'p', x: 'عشان كده الناس بتتكلم عنه قبل الماتش بأسبوع. لو انت جديد، اسمع أكتر ما تتكلم، ومتاخدش موقف حاد من أول يوم.' },
+        { t: 'tip', x: 'في مصر، سؤال «بتشجع مين؟» غالبًا معناه الأهلي ولا الزمالك. لو لسه مش اخترت، قول «لسه بتتعلم» بصدق، والناس هتساعدك.' }
+      ]
+    },
+    {
+      title: 'أندية مصر التانية',
+      lead: 'الكورة المصرية أكبر من فريقين.',
+      blocks: [
+        { t: 'ul', items: [
+          'بيراميدز: اتأسس سنة ٢٠٠٨ باسم «الأسيوطي»، واتغير اسمه سنة ٢٠١٨. مشروع قوي وفلوس كبيرة، وكسب دوري أبطال أفريقيا سنة ٢٠٢٥ لأول مرة في تاريخه.',
+          'الإسماعيلي: من الإسماعيلية، «الدراويش». عنده ٣ ألقاب دوري، وجمهوره من أعرق جماهير مصر.',
+          'المصري البورسعيدي: من بورسعيد، جمهوره من أشهر وأشرس الجماهير في مصر.',
+          'الاتحاد السكندري: من الإسكندرية، «سيد البلد»، أقدم نادي في مصر.',
+          'سيراميكا كليوباترا، زد، سموحة، إنبي، الجونة: أندية حديثة بقت بتلعب في المقدمة وتنافس على المراكز الأولى.'
+        ] },
+        { t: 'p', x: 'لو انت من مدينة أو محافظة معينة، غالبًا فيه نادي بيشبهك. ده من أقوى أسباب اختيار فريق: الانتماء للمكان.' }
+      ]
+    },
+    {
+      title: 'أندية أوروبا الكبيرة',
+      lead: 'اللي بتشوفهم في التليفزيون كل أسبوع.',
+      blocks: [
+        { t: 'ul', items: [
+          'ريال مدريد: أكثر فريق كسب دوري أبطال أوروبا في التاريخ. سمعة «الفوز مهما حصل»، ونجوم كبار كل جيل.',
+          'برشلونة: مدرسة اللعب القصير والاستحواذ، وأكاديمية «لا ماسيا» اللي طلعت أشهر اللاعبين.',
+          'مانشستر يونايتد: أكبر جمهور في إنجلترا، وتاريخ كبير مع مدرب أسطوري (فيرجسون).',
+          'ليفربول: جمهور وملعب (أنفيلد) وأغنية «You Will Never Walk Alone» بقيت علامة.',
+          'بايرن ميونخ: القوة الألمانية، وأكتر فريق بيكسب الدوري الألماني.',
+          'يوفنتوس وميلان وإنتر: أندية إيطاليا الكبيرة، تاريخ دفاعي وتكتيكي قوي.',
+          'باريس سان جيرمان: مشروع بفلوس ضخمة، وهدفه الأول البطولة الأوروبية.',
+          'مانشستر سيتي: قوة حديثة، سيطر على إنجلترا في آخر سنين.'
+        ] },
+        { t: 'p', x: 'كل نادي من دول ليه «شخصية». ريال مدريد بيكسب بأي طريقة، برشلونة عايز يلعب جميل، ليفربول بيلعب بضغط وحماس، يوفنتوس بيدافع ويضرب.' },
+        { t: 'tip', x: 'لو اخترت فريق أوروبي، اختاره على حاجة بتحبها فيه، مش لأنه بيكسب. الفرق بتدور: اللي بيكسب النهارده ممكن يبقى في نص الجدول بعد ٣ سنين.' }
+      ]
+    },
+    {
+      title: 'أندية برا أوروبا',
+      lead: 'السعودية وأمريكا الجنوبية وأمريكا الشمالية.',
+      blocks: [
+        { t: 'p', x: 'السعودية: الهلال والنصر والاتحاد والأهلي بقوا من أقوى أندية آسيا، وبيجيبوا نجوم عالميين. الدوري السعودي بقى بيتشاف في مصر كتير.' },
+        { t: 'p', x: 'أمريكا الجنوبية: بوكا جونيورز وريفر بليت في الأرجنتين بيلعبوا «سوبر كلاسيكو» من أشرس الديربيات في العالم. فلامنجو في البرازيل ليه جمهور ضخم.' },
+        { t: 'p', x: 'أمريكا الشمالية: إنتر ميامي بقى مشهور عالميًا بوجود ميسي، والدوري الأمريكي بيكبر بسرعة.' },
+        { t: 'p', x: 'في أفريقيا: الأهلي والزمالك وبيراميدز، والترجي التونسي، والوداد والرجاء المغربيان، وصن داونز الجنوب أفريقي، ومازيمبي الكونغولي. دول أسماء هتسمعها في دوري الأبطال.' }
+      ]
+    }
+  ]
+});
+
+/* الأقسام ٦ و ٧ و ٨ */
+C.sections.push({
+  id: 'terms', num: '٠٦', title: 'قاموس المحللين',
+  tagline: 'الكلام اللي بتسمعه في الاستوديو، بمعنى واحد واضح',
+  desc: 'أكتر من ٤٠ كلمة ومصطلح بيستخدموهم المحللين والمعلقين. كل واحد بسطر واحد. فيه صفحة قاموس كاملة وبتدور فيها.',
+  lessons: [
+    {
+      title: 'ليه المحللين بيتكلموا بلغة غريبة',
+      lead: 'مش تعقيد، ده اختصار. كل مصطلح بيوصف حاجة واحدة بتشوفها.',
+      blocks: [
+        { t: 'p', x: 'المحلل بيقول «ضغط عالي» بدل ما يقول «الفريق بيجري ورا الكورة في نص ملعب الخصم عشان يغصبهم يغلطوا». المصطلح اختصار، ولو عرفت معناه هتفهم الجملة كلها.' },
+        { t: 'p', x: 'المصطلحات نوعين: نوع بيوصف اللعب (استحواذ، ضغط، كتلة)، ونوع بيوصف الأرقام (xG، استحواذ ٦٥٪، تمريرات مفتاحية).' },
+        { t: 'tip', x: 'لو سمعت مصطلح مش فاهمه، متخافش تسأل. الناس بتحب تشرح، والسؤال ده بالذات بيخليك محبوب عند اللي بيحب الكورة.' }
+      ]
+    },
+    {
+      title: 'جمل هتسمعها كل ماتش',
+      lead: '١٠ جمل من الاستوديو، بمعناها الحقيقي.',
+      blocks: [
+        { t: 'ul', items: [
+          '«الماتش مفتوح»: الفريقين بيهاجموا ومفيش دفاع محكم، فالجولات بتيجي بسرعة.',
+          '«بيحط الكورة في الشبكة»: سجل جول.',
+          '«على الطاير»: ضرب الكورة وهي في الهوا من غير ما تستقر.',
+          '«قلة تركيز»: خطأ غبي بسبب شرود، مش قلة مهارة.',
+          '«حسم الأمور»: خلّص الماتش لصالحه ومبقى صعب يتعادل.',
+          '«الخط الخلفي»: خط الدفاع.',
+          '«بيدخل بين الخطوط»: بياخد الكورة في المساحة ما بين وسط الخصم ودفاعه.',
+          '«بيغطي»: بيملأ مكان زميله اللي طلع يهاجم.',
+          '«الكورة التانية»: الكور اللي بتتلم بعد ما تتشال من ركلة مرمى أو تسديدة مرتدة.',
+          '«بيشتغل على الطرف»: بيهاجم من الجناب مش من النص.'
+        ] },
+        { t: 'tip', x: 'لما تسمع «اللاعب ده بيشتغل على الطرف»، معناها إنه جناح أو ظهير بيطلع، مش مهاجم في النص.' }
+      ]
+    },
+    {
+      title: 'الأرقام اللي بتتقال في التحليل',
+      lead: 'استحواذ ٦٥٪ مش معناها إن الفريق أحسن. لازم تعرف تقرا الرقم.',
+      blocks: [
+        { t: 'ul', items: [
+          'الاستحواذ: نسبة الوقت اللي الفريق معاه الكورة. مش دليل على الفوز؛ في فرق بتستحوذ وتخسر.',
+          'الجولات المتوقعة (xG): مجموع احتمالات التسديدات. ٢.٥ xG يعني فرص كويسة، حتى لو مسجلش.',
+          'التسديدات على المرمى: التسديدات اللي كانت هتدخل لولا الحارس.',
+          'التمريرات الناجحة: نسبة التمريرات اللي وصلت لزميل. العالي مش دايمًا حلو: التمريرات الآمنة كتير بتخلي النسبة عالية.',
+          'المسافة المقطوعة: كمية الجري. مفيدة لقياس المجهود، مش الجودة.'
+        ] },
+        { t: 'p', x: 'القاعدة: الرقم لوحده مش حكاية. الحكاية إنك تربط الرقم باللي شفته بعينك.' }
+      ]
+    }
+  ]
+});
+
+C.sections.push({
+  id: 'pick', num: '٠٧', title: 'تختار فريقك',
+  tagline: 'من غير بلاستيك، ومن غير اندفاع',
+  desc: 'اختيار الفريق قرار شخصي مش امتحان. هنا الأسئلة اللي تسألها لنفسك، والخيارات المحلية والعالمية.',
+  lessons: [
+    {
+      title: 'قبل ما تختار: ٥ أسئلة',
+      lead: 'الاختيار الصح هو اللي تعرف تكمله ١٠ سنين.',
+      blocks: [
+        { t: 'ul', items: [
+          '١. أنا من فين؟ لو عندك فريق في مدينتك أو منطقتك، ده أقوى انتماء ومش هتحتاج تشرحه لحد.',
+          '٢. عيلتي وأصحابي بيشجعوا مين؟ المشاركة في الفرحة والخسارة مع ناس بتحبهم بتخلي التجربة أحلى بكتير.',
+          '٣. أنا بحب أشوف إيه؟ فريق بيهاجم ويسجل، ولا فريق بيدافع ويصمد؟ ده بيحدد نوع المتعة.',
+          '٤. أستحمل الخسارة؟ كل فريق بيخسر. لو مش متقبل ده، هتتعب.',
+          '٥. عايز أتابع ماتشات كتير ولا قليلة؟ الدوري المحلي أسهل في المتابعة، الأوروبي محتاج وقت ومصاريف اشتراك.'
+        ] },
+        { t: 'tip', x: 'مفيش إجابة صح وإجابة غلط. فيه إجابة بتريحك، وإجابة بتخليك مشدود.' }
+      ]
+    },
+    {
+      title: 'المشجع الحقيقي والبلاستيك',
+      lead: 'الفرق مش في الفريق اللي بتشجعه، الفرق في طريقة التشجيع.',
+      blocks: [
+        { t: 'p', x: '«المشجع البلاستيك» هو اللي بيختار الفريق اللي بيكسب بس، ويغيّر لما يخسر، وبيتكلم في كل حاجة من غير ما يتفرج. الناس بتكرهه لأنه بياخد فرحة مش بتاعته.' },
+        { t: 'p', x: 'المشجع الحقيقي مش لازم يبقى خبير. المهم:' },
+        { t: 'ul', items: [
+          'يتفرج بانتظام، مش بس في النهائيات.',
+          'يعرف تاريخ فريقه، حتى الفترات الصعبة.',
+          'يتقبل الخسارة من غير ما يهين الخصم.',
+          'يقر بإن الخصم كان أحسن لما يبقى أحسن.',
+          'ميتكلمش عن ماتشات مشفّهاش.'
+        ] },
+        { t: 'p', x: 'مفيش حاجة تمنعك تختار فريق كبير. المشكلة مش في الفريق، المشكلة في إنك تختاره لأنه بيكسب وبس، وتسيب لما يخسر.' }
+      ]
+    },
+    {
+      title: 'خياراتك المحلية',
+      lead: 'الفريق المصري هو أسهل بداية: بتشوف الماتشات، وبتسمع الكلام في الشارع.',
+      blocks: [
+        { t: 'ul', items: [
+          'الأهلي: لو بتحب الهيبة والفوز والتاريخ الكبير، وتستحمل ضغط التوقعات.',
+          'الزمالك: لو بتحب الكورة الفنية والجمهور القريب والإحساس بالنادي كعيلة.',
+          'بيراميدز: لو عايز فريق حديث بيبني مشروع وبيحاول يبقى رقم واحد.',
+          'الإسماعيلي أو المصري أو الاتحاد: لو انت من الإسماعيلية أو بورسعيد أو الإسكندرية، الانتماء للمكان مش هتلاقي زيه.',
+          'فريق من مدينتك: لو عندك فريق في الدرجة الأولى، ده غالبًا أقرب اختيار لقلبك.'
+        ] },
+        { t: 'p', x: 'ميزة الفريق المحلي: الماتشات في متناولك، والكلام عنه في الشارع، والإحساس إنك جزء من حاجة حقيقية.' }
+      ]
+    },
+    {
+      title: 'خياراتك العالمية',
+      lead: 'لو مصر مش جاذبة ليك، أوروبا فيها خيارات بكل شخصية.',
+      blocks: [
+        { t: 'ul', items: [
+          'عايز فريق بيكسب دايمًا: ريال مدريد أو بايرن أو مانشستر سيتي.',
+          'عايز كورة جميلة واستحواذ: برشلونة أو مانشستر سيتي.',
+          'عايز جو وحماس وجمهور: ليفربول أو مانشستر يونايتد أو دورتموند.',
+          'عايز فريق بيكافح ومش دايما الأقوى: أتلتيكو مدريد أو نابولي أو روما.',
+          'عايز تكتيك وانضباط: يوفنتوس أو إنتر أو أتلتيكو.'
+        ] },
+        { t: 'p', x: 'نصيحة عملية: اتفرج على ٣ ماتشات من دوريات مختلفة قبل ما تقرر. اللي هيشدك من غير ما تفكر، هو فريقك.' },
+        { t: 'tip', x: 'مش لازم تختار فريق أوروبي من الأول. ممكن تبقى مصري وتتابع أوروبا من غير ما تشجع فريق معين. ناس كتير بتعمل كده.' }
+      ]
+    }
+  ]
+});
+
+C.sections.push({
+  id: 'talk', num: '٠٨', title: 'تبدأ كلام',
+  tagline: 'أسئلة تخليك جزء من الكلام مش واقف على الجنب',
+  desc: 'أسئلة محترمة بتفتح حوار مع أي حد بيفهم كورة، وإزاي ترد لو حد سألك.',
+  lessons: [
+    {
+      title: 'أسئلة تسألها من غير ما تبان غريب',
+      lead: 'أحسن سؤال هو اللي بيخلي اللي قدامك يحكي.',
+      blocks: [
+        { t: 'p', x: 'الناس بتحب الكلام عن حاجة بتحبها. لو سألت سؤال صادق عن الكورة، اللي قدامك هيتكلم نص ساعة ومش هيزهق.' },
+        { t: 'p', x: 'أمثلة جاهزة (فيه صفحة كاملة بأسئلة أكتر في قسم «بدايات كلام»):' },
+        { t: 'ul', items: [
+          '«مين أحسن لاعب شفته في حياتك؟»',
+          '«إيه أحسن ماتش اتفرجت عليه؟»',
+          '«فريقك ده إيه حكايته؟ عايز أفهم.»',
+          '«إيه أغرب قرار حكم شفته؟»'
+        ] },
+        { t: 'tip', x: 'متسألش «مين هيكسب؟» على طول. السؤال ده بيقفل الكلام، لأن الإجابة كلمة واحدة.' }
+      ]
+    },
+    {
+      title: 'لو حد سألك: بتشجع مين؟',
+      lead: 'الصدق أحسن من التظاهر.',
+      blocks: [
+        { t: 'p', x: 'لو لسه مش اخترت، قول: «أنا لسه بتعلم، ومش عايز أختار بالعافية. بتابع دلوقتي وأشوف مين هيشدني». ده رد محترم وبيدي انطباع كويس.' },
+        { t: 'p', x: 'لو اخترت فريق، قول السبب الحقيقي: «أنا من الإسماعيلية»، «عيلتي زملكاوية»، «حبيت طريقة لعبهم». السبب الحقيقي بيبان صادق.' },
+        { t: 'p', x: 'لو حد بيتريق عليك عشان فريقك خسر، رد بهدوء: «الخسارة جزء من اللعبة». اللي بيتريق بيبان أسوأ منك.' }
+      ]
+    },
+    {
+      title: '٣ حاجات متعملهاش',
+      lead: 'قواعد بسيطة بتخليك محبوب في أي جلسة كورة.',
+      blocks: [
+        { t: 'ul', items: [
+          '١. متتكلمش في ماتش مشفتوش. لو سمعت حد بيتكلم عن ماتش مشفتوش، قول «مشفتوش، إيه اللي حصل؟» بدل ما تدّي رأي.',
+          '٢. متريقش على فريق حد بطريقة شخصية. التنوير في الكورة عادي، الإهانة مش عادي.',
+          '٣. متبقاش «اللي يعرف كل حاجة». لو حد قال معلومة، متعارضهوش على طول، حتى لو متأكد. اسمع الأول.'
+        ] },
+        { t: 'p', x: 'الكورة اجتماعية أكتر من كونها معلومات. الناس بتفتكر الشخص اللي سمعها واحترمها.' }
+      ]
+    }
+  ]
+});
+
+/* القاموس */
+C.glossary = [
+  { t: 'استحواذ', e: 'Possession', d: 'نسبة الوقت اللي الفريق معاه الكورة. مش دليل على إنه أحسن.' },
+  { t: 'ضغط عالي', e: 'High press', d: 'الفريق بيجري ورا الكورة في نص ملعب الخصم عشان يغصبه يغلط.' },
+  { t: 'ضغط متوسط', e: 'Mid block', d: 'الفريق بيستنى الخصم لحد نص الملعب وبعدين يضغط.' },
+  { t: 'كتلة منخفضة', e: 'Low block', d: 'الفريق بيرجع ورا ويسيب الخصم يمسك الكورة ويقفل المساحات.' },
+  { t: 'هجمة مرتدة', e: 'Counter-attack', d: 'هجمة سريعة بعد ما الفريق ياخد الكورة وهو بيدافع.' },
+  { t: 'الجهد المضاد', e: 'Counter-press', d: 'لما الفريق يخسر الكورة ويرجع يضغط فورًا عشان ياخدها تاني.' },
+  { t: 'تسلل', e: 'Offside', d: 'لاعب في وضع تسلل لما يستلم الكورة قدام آخر مدافع في نص ملعب الخصم وقت التمريرة.' },
+  { t: 'رجل لرجل', e: 'Man-marking', d: 'كل مدافع بيمسك لاعب معين ويقف معاه في كل مكان، مش بيحمي منطقة.' },
+  { t: 'منطقة', e: 'Zonal marking', d: 'المدافع بيحمي مساحة في الملعب، واللي يدخلها بيتصدى له.' },
+  { t: 'تشكيل', e: 'Formation', d: 'توزيع اللاعبين على الملعب، زي ٤-٣-٣. بيتكتب من الدفاع للهجوم.' },
+  { t: 'عرضية', e: 'Cross', d: 'كورة بتتبعت من الجناب للمنطقة عشان حد ياخدها براسه أو رجله.' },
+  { t: 'بينية', e: 'Through ball', d: 'تمريرة بتتخطى خط الدفاع وبتوصل زميل وراهم.' },
+  { t: 'بين الخطوط', e: 'Between the lines', d: 'المساحة ما بين وسط الخصم ودفاعه. أخطر مكان في الملعب.' },
+  { t: 'xG (الجولات المتوقعة)', e: 'Expected goals', d: 'رقم بيحسب احتمال إن كل تسديدة تبقى جول. ٢.٥ xG يعني فرص كويسة.' },
+  { t: 'xA (الصناعة المتوقعة)', e: 'Expected assists', d: 'نفس فكرة xG بس للتمريرة اللي بتوصل زميل في وضع تسديد.' },
+  { t: 'بناء اللعب', e: 'Build-up', d: 'أول مرحلة: إزاي الفريق بيطلع بالكورة من الدفاع للوسط.' },
+  { t: 'الخط الخلفي', e: 'Back line', d: 'خط الدفاع كوحدة واحدة.' },
+  { t: 'التغطية', e: 'Cover', d: 'لاعب بيملأ مكان زميله اللي طلع يهاجم أو اتحرك من مكانه.' },
+  { t: 'المهاجم الوهمي', e: 'False 9', d: 'مهاجم بينزل للوسط بدل ما يقف قدام الدفاع، عشان يخرب تمركزهم.' },
+  { t: 'الظهير الجناح', e: 'Wing-back', d: 'ظهير بيطلع يهاجم كأنه جناح، ولازم الوسط يغطي مكانه.' },
+  { t: 'بوكس تو بوكس', e: 'Box-to-box', d: 'وسط بيلعب من منطقة جزاه لمنطقة جزاهم: بيدافع ويهاجم.' },
+  { t: 'صانع ألعاب', e: 'Playmaker', d: 'اللاعب اللي بيصنع الفرص بالتمريرات. غالبًا رقم ١٠.' },
+  { t: 'ريجيستا', e: 'Regista', d: 'وسط مدافع بيعمل كل حاجة بالكورة من العمق، بيمرر ويوزّع.' },
+  { t: 'الكورة التانية', e: 'Second ball', d: 'الكورة اللي بتتلم بعد ما تتشال أو ترتد من الدفاع أو من ركلة مرمى.' },
+  { t: 'التحول', e: 'Transition', d: 'اللحظة اللي الكورة بتتنقل من فريق للتاني: من دفاع لهجوم أو العكس.' },
+  { t: 'التدخل', e: 'Tackle', d: 'محاولة اللاعب ياخد الكورة من قدم الخصم. التدخل الناجح بيوقف هجمة.' },
+  { t: 'قطع الكرة', e: 'Interception', d: 'لاعب بيقطع تمريرة الخصم قبل ما توصل.' },
+  { t: 'الكرة الثابتة', e: 'Set piece', d: 'أي كورة بتبدأ من وقفة: ركنية، حرة، تماس، ركلة جزاء.' },
+  { t: 'الحائط البشري', e: 'Wall', d: 'صف من اللاعبين واقفين جنب بعض عشان يصدوا ركلة حرة.' },
+  { t: 'التمريرة الحاسمة', e: 'Assist', d: 'التمريرة اللي جابت جول لزميل.' },
+  { t: 'هاتريك', e: 'Hat-trick', d: 'لاعب بيسجل ٣ جولات في ماتش واحد.' },
+  { t: 'نظافة الشباك', e: 'Clean sheet', d: 'الفريق خلص الماتش من غير ما يستقبل جول.' },
+  { t: 'الوقت بدل الضائع', e: 'Stoppage time', d: 'الدقايق اللي الحكم بيضيفها آخر الشوط تعويضًا للوقت اللي ضاع.' },
+  { t: 'ركلة الجزاء', e: 'Penalty', d: 'ركلة من ١١ متر بعد خطأ جوه منطقة الجزاء.' },
+  { t: 'الركلات الترجيحية', e: 'Penalty shootout', d: '٥ ركلات لكل فريق بعد التعادل في ماتش لازم يتحسم.' },
+  { t: 'الذهاب والعودة', e: 'Two legs', d: 'ماتشين، واحد في ملعب كل فريق، ومجموع الجولات بيحدد مين يكمل.' },
+  { t: 'مجموع الأهداف', e: 'Aggregate', d: 'مجموع جولات الفريق في الماتشين.' },
+  { t: 'هدف الأرض', e: 'Away goals', d: 'قاعدة قديمة كانت بتخلي الجول بره البيت أهم في التعادل. أوروبا شالتها ٢٠٢١.' },
+  { t: 'الفار', e: 'VAR', d: 'حكم الفيديو اللي بيراجع ٤ حالات بس: جول، جزاء، أحمر، هوية لاعب.' },
+  { t: 'الحكم الرابع', e: 'Fourth official', d: 'الحكم اللي على الخط، بيشيل التبديلات وبيعلن الوقت بدل الضائع.' },
+  { t: 'الديربي', e: 'Derby', d: 'ماتش بين فريقين من نفس المدينة أو المنطقة. تنافسه أكبر من ٣ نقاط.' },
+  { t: 'الكلاسيكو', e: 'Clasico', d: 'اسم بيتقال على أكبر ماتشات التنافس في بلد معين، زي ريال مدريد وبرشلونة.' },
+  { t: 'القمة', e: 'The summit', d: 'اسم ماتش الأهلي والزمالك في مصر.' },
+  { t: 'الألتراس', e: 'Ultras', d: 'مجموعات جمهور منظمة بتشجع بأغاني ورقصات وتيفوهات.' },
+  { t: 'الميركاتو', e: 'Transfer window', d: 'فترة الانتقالات اللي الأندية بتتعاقد فيها مع لاعبين.' },
+  { t: 'الإعارة', e: 'Loan', d: 'لاعب بيلعب في نادي تاني لموسم أو أكتر، وبيرجع لناديه الأصلي بعدها.' },
+  { t: 'الشبكة', e: 'The net', d: 'كلام دارج: «حطها في الشبكة» يعني سجل جول.' },
+  { t: 'الماتش المفتوح', e: 'Open game', d: 'ماتش الفريقين فيه بيهاجموا، فالجولات بتيجي بسرعة.' }
+];
+
+/* أسئلة الكلام + أداة اختيار الفريق */
+C.starters = [
+  { g: 'أسئلة تفتح الكلام', items: [
+    'مين أحسن لاعب شفته في حياتك؟ وليه؟',
+    'إيه أحسن ماتش اتفرجت عليه في حياتك؟',
+    'فريقك إيه حكايته؟ عايز أفهم من الأول.',
+    'إيه أكتر جول مش هتنساه؟',
+    'مين أكتر مدرب بتحبه؟'
+  ]},
+  { g: 'أسئلة عن فريقه', items: [
+    'بتشجعه من امتى؟',
+    'إيه أحسن موسم شفته ليه؟',
+    'مين أكتر لاعب في تاريخه بتحبه؟',
+    'إيه أكتر خسارة وجعتك؟',
+    'الجمهور بتاعه إيه حكايته؟'
+  ]},
+  { g: 'أسئلة تخليك تتعلم', items: [
+    'إيه الفرق بين الدوري والكأس؟ بصراحة لسه بلخبط.',
+    'التسلل بيتحسب إزاي بالظبط؟',
+    'إيه معنى «ضغط عالي»؟ بسمعها كتير.',
+    'إيه الفرق بين دوري أبطال أوروبا والدوري الأوروبي؟',
+    'إيه أحسن دوري أتابعه كبداية؟',
+    'إيه الفرق بين صانع الألعاب والوسط المدافع؟'
+  ]},
+  { g: 'أسئلة خفيفة', items: [
+    'لو تختار لاعب واحد يلعب في فريقك، تختار مين؟',
+    'إيه أغرب قرار حكم شفته؟',
+    'فيه فريق بتكرهه؟ وليه؟',
+    'مين هيكسب القمة الجاية؟',
+    'إيه أحسن ملعب اتفرجت فيه على ماتش؟'
+  ]}
+];
+
+C.picker = {
+  intro: '٥ أسئلة صغيرة. مش امتحان، ومفيش إجابة غلط. اختار اللي يشبهك وهنقولك إيه نوع المشجع اللي انت عليه، وإيه نوع الأندية اللي تناسبك.',
+  qs: [
+    { q: 'أهم حاجة في الفريق اللي هتشجعه؟', opts: [
+      { l: 'إنه من بلدي أو منطقتي', tag: 'local' },
+      { l: 'إنه بيلعب كورة حلوة', tag: 'style' },
+      { l: 'إنه بيكسب وبياخد بطولات', tag: 'glory' },
+      { l: 'إنه عنده جمهور وجو رهيب', tag: 'atmosphere' }
+    ]},
+    { q: 'لما فريقك يخسر، بتعمل إيه؟', opts: [
+      { l: 'بزعل يوم وأرجع أتابع', tag: 'style' },
+      { l: 'بحلل إيه اللي حصل', tag: 'tactics' },
+      { l: 'بفكر في الماتش الجاي', tag: 'glory' },
+      { l: 'بقعد أتكلم مع أصحابي', tag: 'atmosphere' }
+    ]},
+    { q: 'بتتفرج على الكورة أكتر إمتى؟', opts: [
+      { l: 'مع العيلة أو الأصحاب', tag: 'atmosphere' },
+      { l: 'لوحدي ومركز في التفاصيل', tag: 'tactics' },
+      { l: 'في النهائيات والماتشات الكبيرة', tag: 'glory' },
+      { l: 'ماتشات فريقي المحلي', tag: 'local' }
+    ]},
+    { q: 'إيه اللي بيشدك في لاعب؟', opts: [
+      { l: 'المهارة واللمسة', tag: 'style' },
+      { l: 'القتال والجري طول الماتش', tag: 'local' },
+      { l: 'الجولات والأرقام', tag: 'glory' },
+      { l: 'قراءة اللعب والقرارات', tag: 'tactics' }
+    ]},
+    { q: 'لو تختار تروح ماتش واحد بس، تختار إيه؟', opts: [
+      { l: 'ديربي في ملعب مليان', tag: 'atmosphere' },
+      { l: 'فريقي المحلي في ملعبه', tag: 'local' },
+      { l: 'نهائي دوري أبطال أوروبا', tag: 'glory' },
+      { l: 'ماتش تكتيكي بين فريقين كبار', tag: 'tactics' }
+    ]}
+  ],
+  results: {
+    local: {
+      title: 'صاحب الانتماء',
+      d: 'انت بتشجع بحس المكان، مش بالأرقام. ده أحسن نوع مشجع: بيكمل مع الفريق في الحلو والوحش، والناس بتحترمه لأنه صادق.',
+      fit: ['فريق مدينتك أو محافظتك', 'الإسماعيلي لو من الإسماعيلية', 'المصري لو من بورسعيد', 'الاتحاد لو من إسكندرية']
+    },
+    style: {
+      title: 'محب الكورة الحلوة',
+      d: 'انت بتتفرج عشان المتعة. بتفضل ماتش حلو على نتيجة، وده بيخليك تقدر الفرق اللي بتلعب بفن حتى لو مش بتكسب.',
+      fit: ['برشلونة', 'مانشستر سيتي', 'الزمالك (مدرسة الفن)', 'بيراميدز']
+    },
+    glory: {
+      title: 'محب الفوز',
+      d: 'انت عايز تكون في الجانب اللي بيكسب. ده مش عيب، بس اختار فريق كبير وكمّل معاه في السنينة الوحشة كمان، وإلا هتبقى «بلاستيك».',
+      fit: ['الأهلي', 'ريال مدريد', 'بايرن ميونخ', 'مانشستر سيتي']
+    },
+    atmosphere: {
+      title: 'محب الجو والجمهور',
+      d: 'الكورة عندك تجربة اجتماعية: الأغاني، التيفوهات، اللمة. انت محتاج فريق جمهوره حقيقي.',
+      fit: ['الأهلي', 'الزمالك', 'ليفربول', 'دورتموند']
+    },
+    tactics: {
+      title: 'محب التكتيك',
+      d: 'انت بتستمتع بالتفاصيل: مين بيغطي مين، وإزاي الخطة بتتغير. هتحب تسمع التحليل أكتر من الجولات نفسها.',
+      fit: ['يوفنتوس', 'إنتر', 'أتلتيكو مدريد', 'أي فريق بيلعب بخطة واضحة']
+    }
+  }
+};
+
+/* الاختبارات: ٦ اختبارات، ٦-٧ أسئلة لكل قسم */
+C.quizzes = {
+  rules: [
+    { q: 'الماتش بيتكون من كام شوط؟', o: ['شوط واحد ٩٠ دقيقة', 'شوطين ٤٥ دقيقة لكل واحد', '٤ شوطين ٢٥ دقيقة'], a: 1, w: 'شوطين، كل واحد ٤٥ دقيقة، وبينهم استراحة.' },
+    { q: 'الحكم ضاف ٤ دقايق في الشوط الأول. ده معناه؟', o: ['الشوط بقى ٤٩ دقيقة والشوط التاني ٤١', 'وقت تعويض عن الوقت اللي ضاع', 'الماتش بيتعاد'], a: 1, w: 'الوقت بدل الضائع تعويض، مش وقت إضافي للفريق.' },
+    { q: 'لاعب واقف ورا آخر مدافع، وزميله بعتله بينية. إمتى يبقى متسلل؟', o: ['لما يستلم الكورة وكان متسلل وقت التمريرة', 'لما يجري أسرع من المدافع', 'كل ما يبقى في نص ملعب الخصم'], a: 0, w: 'الحسبة بتتعمل في لحظة التمريرة، والحكم على الاستلام أو التأثير في اللعب.' },
+    { q: 'كورة جات للاعب من رمية تماس. ممكن يبقى متسلل؟', o: ['أيوه', 'لا، التسلل ما بيتحسبش من رمية التماس', 'بس لو جوه المنطقة'], a: 1, w: 'ما فيش تسلل من رمية تماس ولا ركنية ولا ركلة مرمى.' },
+    { q: 'لاعب واخد كارت أصفر، وبعدين أصفر تاني في نفس الماتش. إيه بيحصل؟', o: ['بيكمل عادي', 'بيتطرد ويخرج', 'الحكم بيغيّر الأصفر لأحمر بس'], a: 1, w: 'الأصفر التاني = طرد فورًا، وفريقه بيكمل بـ١٠ لاعبين.' },
+    { q: 'VAR بيتدخل في أنهي حالة؟', o: ['رمية تماس غلط', 'كارت أصفر', 'ركلة جزاء أو جول'], a: 2, w: 'الحالات الأربعة: جول، جزاء، كارت أحمر مباشر، هوية لاعب.' },
+    { q: 'في الدوري، التعادل بيدّي كام نقطة لكل فريق؟', o: ['نقطة واحدة', 'صفر', 'نقطتين'], a: 0, w: 'الفوز ٣، التعادل ١، الخسارة ٠.' }
+  ],
+  positions: [
+    { q: 'الرقم ٦ في الكورة الحديثة بيلعب فين؟', o: ['قلب دفاع', 'وسط مدافع قدام الدفاع', 'جناح'], a: 1, w: 'الستة هو الوسط المدافع: بيقطع الكورة ويغطي المساحات.' },
+    { q: 'شغل صانع الألعاب الأساسي؟', o: ['يمنع الجولات', 'يصنع الفرص بالتمريرات', 'ياخد الكرات العرضية'], a: 1, w: 'بيوصل التمريرات اللي بتفتح الدفاع وبيصنع جولات.' },
+    { q: '«بوكس تو بوكس» يعني؟', o: ['لاعب بيلعب من منطقة جزاه لمنطقة جزاهم', 'لاعب بيلعب في منطقة واحدة بس', 'حارس بيطلع يهاجم'], a: 0, w: 'وسط شامل بيدافع ويهاجم ويغطي الملعب كله.' },
+    { q: 'قلب الدفاع اللي «بيلعب» معناه؟', o: ['بيلعب في كل المراكز', 'بيعرف يطلع بالكورة ويبني من ورا', 'بيلعب في الوسط'], a: 1, w: 'نوع بيعرف يطلع بالكورة ويبدأ الهجمة من الدفاع.' },
+    { q: 'المهاجم الوهمي بيعمل إيه؟', o: ['بينزل للوسط عشان يخرب تمركز الدفاع', 'بيقف على خط المرمى', 'بيلعب حارس'], a: 0, w: 'بيسحب مدافع معاه ويخلي الأجنحة تدخل المساحة.' },
+    { q: 'xG معناه؟', o: ['عدد التمريرات', 'الجولات المتوقعة من التسديدات', 'عدد الجولات المسجلة'], a: 1, w: 'قيمة احتمالية لكل تسديدة. ٢.٥ xG يعني فرص كويسة.' }
+  ],
+  tactics: [
+    { q: 'في ٤-٣-٣، الرقم الأول بيتحسب من فين؟', o: ['من الهجوم', 'من الدفاع', 'من الوسط'], a: 1, w: 'الأرقام دايمًا من الدفاع للهجوم.' },
+    { q: 'الضغط العالي هتشوفه إزاي؟', o: ['الفريق كله راجع ورا', 'المهاجمين قريبين من دفاع الخصم', 'الفريق بيلعب كرات طويلة'], a: 1, w: 'الضغط العالي يعني ضغط في نص ملعب الخصم.' },
+    { q: 'الكتلة المنخفضة معناها إن الفريق؟', o: ['ضعيف', 'بيرجع ويسيب الخصم يمسك الكورة ويقفل المساحات', 'بيهاجم من غير دفاع'], a: 1, w: 'خطة مقصودة بتحتاج انضباط، مش ضعف.' },
+    { q: '٤-٢-٣-١ بيبني على أنهي مركز؟', o: ['صانع الألعاب (١٠)', 'الحارس', 'الظهير'], a: 0, w: 'التلاتة اللي قدام الوسط بيدخلوا صانع ألعاب.' },
+    { q: 'المساحة اللي بتتحرك فيها الهجمة المرتدة؟', o: ['قدام المرمى', 'ورا الظهيرين اللي طلعوا', 'جوه منطقة الجزاء بس'], a: 1, w: 'لما الظهيرين بيطلعوا، المساحة وراهم بتبقى مفتوحة.' },
+    { q: '«بين الخطوط» قصده؟', o: ['ما بين وسط الخصم ودفاعه', 'ما بين الحكم والخط', 'بين الشوطين'], a: 0, w: 'أخطر مساحة في الملعب، واللي ياخد الكورة فيها بيعمل فرق.' }
+  ],
+  comps: [
+    { q: 'دوري أبطال أوروبا بشكله الجديد فيه كام فريق؟', o: ['٣٢', '٣٦', '٢٤'], a: 1, w: '٣٦ فريق في دوري واحد كبير، وكل فريق بيلعب ٨ ماتشات.' },
+    { q: 'في الشكل الجديد، الفرق من ٩ لـ٢٤ بتعمل إيه؟', o: ['بتخرج', 'بتلعب ملحق ذهاب وعودة', 'بتتأهل على طول'], a: 1, w: 'أول ٨ على طول لدور الـ١٦، ومن ٩ لـ٢٤ بيلعبوا ملحق.' },
+    { q: 'دوري أبطال أفريقيا فيه كام فريق في دور المجموعات؟', o: ['١٦ في ٤ مجموعات', '٣٢ في ٨ مجموعات', '٢٤ في ٦ مجموعات'], a: 0, w: '١٦ فريق، ٤ مجموعات، وأول اتنين بيكملوا.' },
+    { q: 'كأس العالم الجديدة فيها كام منتخب؟', o: ['٣٢', '٤٨', '٢٤'], a: 1, w: '٤٨ منتخب في ١٢ مجموعة، وأول اتنين + أحسن ٨ توالث.' },
+    { q: 'كأس أمم أفريقيا فيها كام منتخب؟', o: ['١٦', '٢٤', '٣٢'], a: 1, w: '٢٤ منتخب في ٦ مجموعات من ٤.' },
+    { q: 'مين الأكتر تتويجًا بدوري أبطال أفريقيا؟', o: ['الزمالك', 'الأهلي', 'الترجي'], a: 1, w: 'الأهلي بـ١٢ لقب، والزمالك ٥.' }
+  ],
+  clubs: [
+    { q: 'الأهلي اتأسس سنة؟', o: ['١٩٠٧', '١٩١١', '١٩٤٨'], a: 0, w: '٢٤ أبريل ١٩٠٧، والكاف اختاره نادي القرن الأفريقي سنة ٢٠٠٠.' },
+    { q: 'الزمالك معروف بأي لقب؟', o: ['القلعة الحمراء', 'القلعة البيضاء', 'المارد الأزرق'], a: 1, w: 'القلعة البيضاء، ولونه الأبيض.' },
+    { q: 'بيراميدز كسب دوري أبطال أفريقيا لأول مرة سنة؟', o: ['٢٠١٨', '٢٠٢٥', '٢٠٢٠'], a: 1, w: 'كسب البطولة سنة ٢٠٢٥، وهو مشروع بدأ سنة ٢٠٠٨ باسم الأسيوطي.' },
+    { q: 'أكتر فريق كسب دوري أبطال أوروبا؟', o: ['ريال مدريد', 'ميلان', 'ليفربول'], a: 0, w: 'ريال مدريد هو صاحب الرقم القياسي في البطولة.' },
+    { q: '«القمة» في مصر ماتش بين مين؟', o: ['الأهلي والزمالك', 'الأهلي والإسماعيلي', 'الزمالك وبيراميدز'], a: 0, w: 'القمة = الأهلي ضد الزمالك، أكبر ديربي في أفريقيا.' },
+    { q: 'مين الأكتر تتويجًا بكأس أمم أفريقيا؟', o: ['الكاميرون', 'مصر', 'نيجيريا'], a: 1, w: 'مصر بـ٧ ألقاب.' }
+  ],
+  terms: [
+    { q: '«الاستحواذ ٦٥٪» معناها إن الفريق؟', o: ['كسب الماتش', 'معاه الكورة ٦٥٪ من الوقت', 'سجل ٦٥٪ من جولاته'], a: 1, w: 'نسبة الوقت اللي الفريق كان معاه الكورة، ومش دليل على الفوز.' },
+    { q: '«هجمة مرتدة» هي؟', o: ['هجمة بعد ما تاخد الكورة وانت بتدافع', 'ركلة جزاء', 'كرة من الركنية'], a: 0, w: 'هجمة سريعة في المساحة اللي سابها الخصم.' },
+    { q: '«رجل لرجل» يعني؟', o: ['كل مدافع بيمسك لاعب معين', 'كل لاعب بيدافع في منطقة', 'لاعبين اتنين بيهاجموا'], a: 0, w: 'دفاع فردي، عكس الدفاع بالمناطق.' },
+    { q: '«كلين شيت» يعني؟', o: ['الفريق مسجلش', 'الفريق ما استقبلش جول', 'الفريق غيّر القميص'], a: 1, w: 'نظافة الشباك: خلص الماتش من غير ما يستقبل.' },
+    { q: '«الديربي» هو ماتش بين؟', o: ['فريقين من نفس المدينة أو المنطقة', 'فريقين من بلدين', 'بطل الدوري وبطل الكأس'], a: 0, w: 'تنافسه أكبر من ٣ نقاط بسبب القرب والانتماء.' },
+    { q: '«التمريرة الحاسمة» هي؟', o: ['أي تمريرة صح', 'التمريرة اللي جابت جول', 'التمريرة الطويلة'], a: 1, w: 'الأسيست: التمريرة اللي جابت جول لزميل.' }
+  ]
+};
+</script>
+<script>/* ===== كورة ١٠١ — التطبيق ===== */
+(function(){
+  'use strict';
+  var app = document.getElementById('app');
+  var tbTitle = document.getElementById('tbTitle');
+  var tbBack = document.getElementById('tbBack');
+  var tbBrand = document.getElementById('tbBrand');
+  var tbSearch = document.getElementById('tbSearch');
+  var tabbar = document.getElementById('tabbar');
+  var KEY = 'k101.v1';
+  var store = {done:{}, scores:{}};
+  try{ var raw = localStorage.getItem(KEY); if(raw) store = Object.assign(store, JSON.parse(raw)); }catch(e){}
+  function save(){ try{ localStorage.setItem(KEY, JSON.stringify(store)); }catch(e){} }
+
+  var SECTIONS = C.sections;
+  function secById(id){ for(var i=0;i<SECTIONS.length;i++) if(SECTIONS[i].id===id) return SECTIONS[i]; return null; }
+  function lessonKey(sec, i){ return sec.id+'-'+i; }
+  function totalLessons(){ var n=0; SECTIONS.forEach(function(s){ n+=s.lessons.length; }); return n; }
+  function doneCount(){ return Object.keys(store.done).filter(function(k){ return store.done[k]; }).length; }
+
+  /* ===== أدوات نص ===== */
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function norm(s){
+    return String(s).toLowerCase()
+      .replace(/[\u064B-\u0652\u0670\u0640\u06D6-\u06ED]/g,'')
+      .replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')
+      .replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/ء/g,'')
+      .replace(/[^\u0600-\u06FF0-9a-z ]/g,' ')
+      .replace(/\s+/g,' ').trim();
+  }
+  var AR = ['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+  function arNum(n){ return String(n).replace(/[0-9]/g, function(d){ return AR[+d]; }); }
+
+  /* ===== أيقونات ===== */
+  var ICON = {
+    back:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>',
+    search:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>',
+    home:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 10v10h14V10"/></svg>',
+    book:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 016.5 3H20v16H6.5A2.5 2.5 0 004 21.5z"/><path d="M4 18.5V5.5"/></svg>',
+    shield:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg>',
+    chat:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>',
+    check:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>'
+  };
+
+  /* ===== بناء صفحات ===== */
+  function blocksHTML(blocks){
+    var out = '';
+    blocks.forEach(function(b){
+      if(b.t==='p') out += '<p>'+esc(b.x)+'</p>';
+      else if(b.t==='h') out += '<h3>'+esc(b.x)+'</h3>';
+      else if(b.t==='ul'){ out += '<ul>'; b.items.forEach(function(it){ out += '<li>'+esc(it)+'</li>'; }); out += '</ul>'; }
+      else if(b.t==='tip') out += '<div class="tip">'+esc(b.x)+'</div>';
+      else if(b.t==='ex') out += '<div class="ex">'+esc(b.x)+'</div>';
+    });
+    return out;
+  }
+
+  function viewHome(){
+    var total = totalLessons(), done = doneCount(), pct = Math.round(done/total*100);
+    var cards = SECTIONS.map(function(s){
+      var d = s.lessons.filter(function(l,i){ return store.done[lessonKey(s,i)]; }).length;
+      var p = Math.round(d/s.lessons.length*100);
+      return '<a class="card" href="#/s/'+s.id+'">'
+        + '<div class="num">'+s.num+'</div>'
+        + '<h3>'+esc(s.title)+'</h3>'
+        + '<div class="tag">'+esc(s.tagline)+'</div>'
+        + '<div class="meta"><span>'+arNum(s.lessons.length)+' دروس</span><span class="bar"><i style="width:'+p+'%"></i></span><span>'+arNum(d)+'/'+arNum(s.lessons.length)+'</span></div>'
+        + '</a>';
+    }).join('');
+
+    return '<div class="hero wrap">'
+      + '<div class="kicker">دليل المبتدئ</div>'
+      + '<h1>كورة ١٠١</h1>'
+      + '<p class="sub">من أول «إيه ده؟» لحد ما تتكلم في الكورة بثقة. بالعربي، وبالعقل.</p>'
+      + '<div class="stats"><span class="chip">تقدّمك <b>'+arNum(pct)+'٪</b></span><span class="chip">'+arNum(total)+' درس</span><span class="chip">٦ اختبارات</span></div>'
+      + '<a class="btn primary" href="#/l/'+SECTIONS[0].id+'/0">يلا نبدأ من الأول</a>'
+      + '</div>'
+      + '<div class="wrap">'
+      + '<div id="installSlot"></div>'
+      + '<div class="sec-head"><h2>الطريق كله</h2><span class="more">'+arNum(done)+' خلصت</span></div>'
+      + '<div class="card-list">'+cards+'</div>'
+      + '<div class="sec-head"><h2>أدوات سريعة</h2></div>'
+      + '<div class="card-list">'
+      +   '<a class="card" href="#/g"><h3>قاموس المحللين</h3><div class="tag">'+arNum(C.glossary.length)+' مصطلح بمعنى واحد واضح</div></a>'
+      +   '<a class="card" href="#/pick"><h3>اختار فريقك</h3><div class="tag">٥ أسئلة وهنقولك إيه نوع المشجع اللي انت عليه</div></a>'
+      +   '<a class="card" href="#/starters"><h3>أسئلة الكلام</h3><div class="tag">'+arNum(C.starters.reduce(function(a,g){return a+g.items.length;},0))+' سؤال تفتح بيهم أي حوار كورة</div></a>'
+      + '</div>'
+      + foot() + '</div>';
+  }
+
+  function viewSection(id){
+    var s = secById(id);
+    if(!s) return viewNotFound();
+    var rows = s.lessons.map(function(l,i){
+      var k = lessonKey(s,i), on = store.done[k];
+      return '<a class="lrow'+(on?' done':'')+'" href="#/l/'+s.id+'/'+i+'">'
+        + '<span class="n">'+(on?ICON.check:arNum(i+1))+'</span>'
+        + '<span class="t">'+esc(l.title)+'</span>'
+        + '<span class="chev">'+ICON.back+'</span></a>';
+    }).join('');
+    var sc = store.scores[s.id];
+    var quiz = C.quizzes[s.id] ? '<a class="btn" href="#/q/'+s.id+'">اختبر نفسك في القسم ده'+(sc?' · أحسن نتيجة '+arNum(sc)+'/'+arNum(C.quizzes[s.id].length):'')+'</a>' : '';
+    return '<div class="wrap lesson">'
+      + '<div class="eyebrow">القسم '+s.num+'</div>'
+      + '<h1>'+esc(s.title)+'</h1>'
+      + '<p class="lead">'+esc(s.desc)+'</p>'
+      + '<div class="lesson-list">'+rows+'</div>'
+      + '<div class="btn-row" style="margin-top:18px">'+quiz+'</div>'
+      + foot()+'</div>';
+  }
+
+  function viewLesson(secId, idx){
+    var s = secById(secId); if(!s) return viewNotFound();
+    var i = parseInt(idx,10); var l = s.lessons[i]; if(!l) return viewNotFound();
+    var k = lessonKey(s,i), on = !!store.done[k];
+    var prev = i>0 ? '<a class="btn small ghost" href="#/l/'+s.id+'/'+(i-1)+'">الدرس السابق</a>' : '<a class="btn small ghost" href="#/s/'+s.id+'">القسم</a>';
+    var next = i < s.lessons.length-1
+      ? '<a class="btn small" href="#/l/'+s.id+'/'+(i+1)+'">الدرس اللي بعده</a>'
+      : (C.quizzes[s.id] ? '<a class="btn small" href="#/q/'+s.id+'">اختبر نفسك</a>' : '<a class="btn small" href="#/s/'+s.id+'">خلصت القسم</a>');
+    return '<div class="wrap lesson">'
+      + '<div class="eyebrow">'+esc(s.title)+' · درس '+arNum(i+1)+' من '+arNum(s.lessons.length)+'</div>'
+      + '<h1>'+esc(l.title)+'</h1>'
+      + '<p class="lead">'+esc(l.lead)+'</p>'
+      + '<div class="body">'+blocksHTML(l.blocks)+'</div>'
+      + '<button class="btn '+(on?'':'primary')+'" id="markBtn" data-k="'+k+'">'+(on?'✓ خلصته (اضغط للإلغاء)':'علّمه كدرس خلصته')+'</button>'
+      + '<div class="lesson-foot">'+prev+next+'</div>'
+      + foot()+'</div>';
+  }
+
+  function viewQuiz(secId){
+    var qs = C.quizzes[secId]; var s = secById(secId);
+    if(!qs || !s) return viewNotFound();
+    return '<div class="wrap" id="quizWrap"></div>';
+  }
+
+  function quizRender(secId, st){
+    var qs = C.quizzes[secId], s = secById(secId);
+    var wrapEl = document.getElementById('quizWrap');
+    if(!wrapEl) return;
+    if(st.i >= qs.length){
+      var pct = Math.round(st.ok/qs.length*100);
+      var best = store.scores[secId] || 0;
+      if(st.ok > best){ store.scores[secId] = st.ok; save(); }
+      var msg = pct>=85 ? 'ممتاز. انت فهمت القسم ده كويس.' : pct>=60 ? 'كويس. راجع الدروس اللي غلطت فيها وهتبقى تمام.' : 'محصلش حاجة، الاختبار مش امتحان. ارجع للدروس وجرب تاني.';
+      wrapEl.innerHTML = '<div class="quiz-top"><span class="cnt">'+esc(s.title)+'</span></div>'
+        + '<div class="score"><div class="big">'+arNum(st.ok)+'<span> / '+arNum(qs.length)+'</span></div>'
+        + '<div class="msg">'+esc(msg)+'</div>'
+        + '<a class="btn primary" href="#/s/'+s.id+'">ارجع للقسم</a>'
+        + '<div style="height:10px"></div>'
+        + '<button class="btn ghost" id="retry">جرّب تاني</button></div>'
+        + foot();
+      document.getElementById('retry').onclick = function(){ quizRender(secId, {i:0, ok:0, answered:false}); };
+      return;
+    }
+    var q = qs[st.i];
+    var opts = q.o.map(function(o,ix){
+      var cls = 'opt';
+      if(st.answered){
+        if(ix===q.a) cls += ' ok';
+        else if(ix===st.pick) cls += ' no';
+      }
+      return '<button class="'+cls+'" data-ix="'+ix+'" '+(st.answered?'disabled':'')+'>'
+        + '<span class="mark">'+(st.answered && ix===q.a ? ICON.check : arNum(ix+1))+'</span>'
+        + '<span>'+esc(o)+'</span></button>';
+    }).join('');
+    var why = st.answered ? '<div class="why"><b>'+(st.pick===q.a?'صح.':'الإجابة الصح: '+esc(q.o[q.a]))+'</b> '+esc(q.w)+'</div>'
+      + '<div style="height:14px"></div><button class="btn primary" id="nextQ">'+(st.i===qs.length-1?'شوف النتيجة':'السؤال اللي بعده')+'</button>' : '';
+    wrapEl.innerHTML = '<div class="quiz-top"><span class="cnt">سؤال '+arNum(st.i+1)+' من '+arNum(qs.length)+'</span><span class="bar"><i style="width:'+(st.i/qs.length*100)+'%"></i></span></div>'
+      + '<div class="qcard"><h2>'+esc(q.q)+'</h2>'+opts+why+'</div>'
+      + '<div class="btn-row" style="margin-top:16px"><a class="btn ghost small" href="#/s/'+s.id+'">خروج</a></div>'
+      + foot();
+    var btns = wrapEl.querySelectorAll('.opt');
+    for(var b=0;b<btns.length;b++){
+      btns[b].onclick = function(){
+        if(st.answered) return;
+        st.pick = +this.getAttribute('data-ix');
+        st.answered = true;
+        if(st.pick === q.a) st.ok++;
+        quizRender(secId, st);
+      };
+    }
+    var nx = document.getElementById('nextQ');
+    if(nx) nx.onclick = function(){ st.i++; st.answered=false; st.pick=null; quizRender(secId, st); };
+  }
+
+  function viewGlossary(){
+    return '<div class="wrap"><div class="sec-head" style="margin-top:22px"><h2>قاموس المحللين</h2><span class="more">'+arNum(C.glossary.length)+' مصطلح</span></div>'
+      + '<div class="searchbar" style="top:0"><input id="gq" type="search" placeholder="دوّر على مصطلح… (تسلل، ضغط، xG)" autocomplete="off" enterkeyhint="search"></div>'
+      + '<div id="glist">'+glossList(C.glossary)+'</div>'+foot()+'</div>';
+  }
+  function glossList(items){
+    if(!items.length) return '<div class="empty">مفيش مصطلح بالاسم ده. جرّب كلمة تانية.</div>';
+    return items.map(function(g){
+      return '<div class="gitem"><div class="gt"><b>'+esc(g.t)+'</b><span>'+esc(g.e)+'</span></div><p>'+esc(g.d)+'</p></div>';
+    }).join('');
+  }
+
+  function viewStarters(){
+    var out = C.starters.map(function(grp){
+      return '<div class="sec-head" style="margin-top:26px"><h2>'+esc(grp.g)+'</h2></div><div class="card-list">'
+        + grp.items.map(function(q){ return '<div class="card" style="padding:16px 18px"><div style="font-size:1rem;line-height:1.6">«'+esc(q)+'»</div></div>'; }).join('')
+        + '</div>';
+    }).join('');
+    return '<div class="wrap"><div class="eyebrow" style="margin-top:22px">بدايات كلام</div><h1 style="font-size:1.7rem">أسئلة تفتح أي حوار كورة</h1>'
+      + '<p class="lead">كلهم أسئلة صادقة، ومش محتاج تعرف إجابتها. سؤال واحد منهم بيكفي تبدأ.</p>'+out+foot()+'</div>';
+  }
+
+  function viewPick(){
+    return '<div class="wrap" id="pickWrap"></div>';
+  }
+  function pickRender(st){
+    var w = document.getElementById('pickWrap'); if(!w) return;
+    var P = C.picker;
+    if(st.i >= P.qs.length){
+      var counts = {};
+      st.tags.forEach(function(t){ counts[t]=(counts[t]||0)+1; });
+      var best = 'local', bv = -1;
+      Object.keys(counts).forEach(function(k){ if(counts[k]>bv){ bv=counts[k]; best=k; } });
+      var r = P.results[best];
+      w.innerHTML = '<div class="eyebrow" style="margin-top:22px">نتيجتك</div>'
+        + '<div class="result-card"><h2>'+esc(r.title)+'</h2><p>'+esc(r.d)+'</p>'
+        + '<div class="fit">'+r.fit.map(function(f){ return '<span>'+esc(f)+'</span>'; }).join('')+'</div></div>'
+        + '<div class="btn-row" style="margin-top:18px"><button class="btn ghost small" id="pickAgain">جرّب تاني</button><a class="btn small" href="#/s/pick/0">اقرا عن اختيار الفريق</a></div>'
+        + foot();
+      document.getElementById('pickAgain').onclick = function(){ pickRender({i:0, tags:[]}); };
+      return;
+    }
+    var q = P.qs[st.i];
+    w.innerHTML = '<div class="eyebrow" style="margin-top:22px">اختار فريقك</div>'
+      + '<h1 style="font-size:1.5rem;margin-bottom:10px">'+esc(q.q)+'</h1>'
+      + '<div class="pick-prog"><i style="width:'+(st.i/P.qs.length*100)+'%"></i></div>'
+      + q.opts.map(function(o,ix){ return '<button class="opt" data-ix="'+ix+'"><span>'+esc(o.l)+'</span></button>'; }).join('')
+      + '<p class="lead" style="margin-top:16px;font-size:.92rem">'+esc(P.intro)+'</p>'
+      + foot();
+    var bs = w.querySelectorAll('.opt');
+    for(var i=0;i<bs.length;i++){
+      bs[i].onclick = function(){
+        st.tags.push(q.opts[+this.getAttribute('data-ix')].tag);
+        st.i++; pickRender(st);
+      };
+    }
+  }
+
+  /* ===== بحث ===== */
+  var index = null;
+  function buildIndex(){
+    if(index) return index;
+    index = [];
+    SECTIONS.forEach(function(s){
+      s.lessons.forEach(function(l,i){
+        var txt = l.lead + ' ' + l.blocks.map(function(b){ return b.x || (b.items||[]).join(' '); }).join(' ');
+        index.push({type:'درس · '+s.title, title:l.title, text:txt, href:'#/l/'+s.id+'/'+i});
+      });
+    });
+    C.glossary.forEach(function(g){ index.push({type:'قاموس', title:g.t, text:g.d, href:'#/g'}); });
+    C.starters.forEach(function(grp){ grp.items.forEach(function(q){ index.push({type:'سؤال كلام', title:q, text:grp.g, href:'#/starters'}); }); });
+    index.forEach(function(it){ it.n = norm(it.title + ' ' + it.text); it.nt = norm(it.title); });
+    return index;
+  }
+  function doSearch(q){
+    var nq = norm(q);
+    if(!nq) return [];
+    var words = nq.split(' ').filter(Boolean);
+    var res = [];
+    buildIndex().forEach(function(it){
+      var ok = true, score = 0;
+      for(var i=0;i<words.length;i++){
+        var w = words[i];
+        if(it.n.indexOf(w) === -1){ ok = false; break; }
+        if(it.nt.indexOf(w) !== -1) score += 12;
+        score += 1;
+      }
+      if(ok){ res.push({it:it, score:score}); }
+    });
+    res.sort(function(a,b){ return b.score-a.score; });
+    return res.slice(0,25);
+  }
+  function viewSearch(q){
+    var res = q ? doSearch(q) : [];
+    var body = q ? (res.length ? res.map(function(r){
+      var snip = r.it.text.length > 120 ? r.it.text.slice(0,120)+'…' : r.it.text;
+      return '<a class="ritem" href="'+r.it.href+'"><div class="rk">'+esc(r.it.type)+'</div><div class="rt">'+esc(r.it.title)+'</div><div class="rx">'+esc(snip)+'</div></a>';
+    }).join('') : '<div class="empty">مفيش نتيجة. جرّب كلمة تانية زي «تسلل» أو «ضغط».</div>') : '<div class="empty">اكتب أي حاجة: تسلل، جزاء، خطة، الأهلي…</div>';
+    return '<div class="wrap"><div class="searchbar" style="top:0"><input id="sq" type="search" placeholder="دوّر في كل حاجة…" value="'+esc(q||'')+'" autocomplete="off" enterkeyhint="search"></div>'
+      + '<div class="rlist">'+body+'</div>'+foot()+'</div>';
+  }
+
+  function viewNotFound(){
+    return '<div class="wrap" style="padding-top:60px;text-align:center"><h1 style="font-size:1.5rem">الصفحة مش موجودة</h1><p class="lead">ارجع للرئيسية وجرب من هناك.</p><a class="btn" href="#/">الرئيسية</a></div>';
+  }
+
+  function foot(){
+    return '<div class="foot"><div class="sig">KERO BASHA</div><div class="sm">كورة ١٠١ · يعمل أوفلاين · من غير حساب</div></div>';
+  }
+
+  /* ===== راوتر ===== */
+  var lastSearch = '';
+  function route(){
+    var h = location.hash.replace(/^#\/?/, '');
+    var parts = h.split('/').filter(function(x){ return x !== ''; });
+    var html = '', title = 'كورة ١٠١', back = false;
+    if(parts.length === 0){ html = viewHome(); title = 'كورة ١٠١'; }
+    else if(parts[0] === 's'){ var s = secById(parts[1]); html = viewSection(parts[1]); title = s ? s.title : 'القسم'; back = true; }
+    else if(parts[0] === 'l'){ var s2 = secById(parts[1]); var li = parseInt(parts[2],10); html = viewLesson(parts[1], parts[2]); title = s2 && s2.lessons[li] ? s2.lessons[li].title : 'درس'; back = true; }
+    else if(parts[0] === 'q'){ var s3 = secById(parts[1]); html = viewQuiz(parts[1]); title = s3 ? 'اختبار · '+s3.title : 'اختبار'; back = true; }
+    else if(parts[0] === 'g'){ html = viewGlossary(); title = 'القاموس'; back = true; }
+    else if(parts[0] === 'pick'){ html = viewPick(); title = 'اختار فريقك'; back = true; }
+    else if(parts[0] === 'starters'){ html = viewStarters(); title = 'أسئلة الكلام'; back = true; }
+    else if(parts[0] === 'search'){ html = viewSearch(lastSearch); title = 'بحث'; back = true; }
+    else { html = viewNotFound(); }
+
+    app.innerHTML = html;
+    tbTitle.textContent = title;
+    tbBack.style.display = back ? 'grid' : 'none';
+    tbBrand.style.display = back ? 'none' : 'flex';
+    tbSearch.style.display = (parts[0]==='search' || parts[0]==='g') ? 'none' : 'grid';
+
+    if(parts[0] === 'q') quizRender(parts[1], {i:0, ok:0, answered:false, pick:null});
+    if(parts[0] === 'pick') pickRender({i:0, tags:[]});
+
+    var mb = document.getElementById('markBtn');
+    if(mb){ mb.onclick = function(){ var k = this.getAttribute('data-k'); store.done[k] = !store.done[k]; save(); route(); }; }
+
+    var gq = document.getElementById('gq');
+    if(gq){ gq.oninput = function(){ var v = norm(this.value); document.getElementById('glist').innerHTML = glossList(v ? C.glossary.filter(function(g){ return norm(g.t+' '+g.e+' '+g.d).indexOf(v) !== -1; }) : C.glossary); }; }
+
+    var sq = document.getElementById('sq');
+    if(sq){ sq.oninput = function(){ lastSearch = this.value; var res = doSearch(this.value); var el = document.querySelector('.rlist'); if(el) el.innerHTML = res.length ? res.map(function(r){ var snip = r.it.text.length>120?r.it.text.slice(0,120)+'…':r.it.text; return '<a class="ritem" href="'+r.it.href+'"><div class="rk">'+esc(r.it.type)+'</div><div class="rt">'+esc(r.it.title)+'</div><div class="rx">'+esc(snip)+'</div></a>'; }).join('') : (lastSearch ? '<div class="empty">مفيش نتيجة.</div>' : ''); }; }
+
+    var tabs = tabbar.querySelectorAll('a');
+    for(var t=0;t<tabs.length;t++){
+      var target = tabs[t].getAttribute('data-route');
+      var on = (target === '' && parts.length===0) || (target && parts[0]===target);
+      tabs[t].className = on ? 'on' : '';
+    }
+    window.scrollTo(0,0);
+    mountInstall();
+  }
+
+  /* ===== تثبيت ===== */
+  var deferred = null;
+  function mountInstall(){
+    var slot = document.getElementById('installSlot');
+    if(!slot) return;
+    if(window.matchMedia('(display-mode: standalone)').matches || navigator.standalone) return;
+    if(!deferred) return;
+    slot.innerHTML = '<div class="install"><div class="txt"><b>ثبّت التطبيق على تليفونك</b>يفتح أوفلاين من غير نت</div><button class="btn primary" id="instBtn">تثبيت</button></div>';
+    document.getElementById('instBtn').onclick = function(){
+      if(!deferred) return;
+      deferred.prompt();
+      deferred.userChoice.then(function(){ deferred = null; var s = document.getElementById('installSlot'); if(s) s.innerHTML=''; });
+    };
+  }
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; mountInstall(); });
+
+  /* ===== تشغيل ===== */
+  tbBack.onclick = function(){ history.back(); };
+  tbSearch.onclick = function(){ location.hash = '#/search'; };
+  window.addEventListener('hashchange', route);
+  route();
+
+  if('serviceWorker' in navigator){
+    window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); });
+  }
+})();
+</script>
+</body>
+</html>
