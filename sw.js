@@ -1,4 +1,4 @@
-const V = 'k101-v4';
+const V = 'k101-v5';
 const ASSETS = ['./manifest.webmanifest','./cairo-arabic.woff2','./cairo-latin.woff2','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil((async () => {
