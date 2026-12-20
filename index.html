@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>كورة ١٠١ — دليل الكورة للمبتدئين</title>
+<title>كورة 101 — دليل الكورة للمبتدئين</title>
 <meta name="description" content="تعلّم الكورة بالعربي: القوانين، المراكز، الخطط، البطولات، الأندية، وكلام المحللين. يعمل أوفلاين من غير نت.">
 <meta name="theme-color" content="#07080A">
 <meta name="color-scheme" content="dark">
@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="كورة ١٠١">
+<meta name="apple-mobile-web-app-title" content="كورة 101">
 <style>/* ===== خطوط ===== */
 @font-face{font-family:Cairo;font-style:normal;font-weight:200 900;font-display:swap;
   src:url(cairo-arabic.woff2) format('woff2');
@@ -87,8 +87,9 @@ svg{display:block}
 .brand .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 14px rgba(63,207,147,.7)}
 
 /* ===== هيرو ===== */
-.hero{position:relative;padding:34px 0 10px;overflow:hidden}
-.hero .pitch{position:absolute;inset:-40px -60px auto -60px;height:320px;opacity:.5;pointer-events:none}
+.hero{position:relative;padding:30px 0 8px;overflow:hidden}
+.hero .pitch{position:absolute;top:-70px;right:-30px;width:340px;height:auto;opacity:.85;pointer-events:none}
+.hero > *{position:relative}
 .kicker{
   display:inline-flex;align-items:center;gap:8px;
   font-size:.78rem;letter-spacing:.16em;font-weight:700;color:var(--amber);
@@ -96,9 +97,10 @@ svg{display:block}
 }
 .kicker:before{content:"";width:26px;height:1px;background:linear-gradient(90deg,transparent,var(--amber))}
 .hero h1{
-  font-size:clamp(2.6rem,12vw,3.6rem);line-height:1.05;letter-spacing:-1.5px;margin:0 0 14px;
+  font-size:clamp(2.1rem,9.5vw,3rem);line-height:1.1;letter-spacing:-1px;margin:0 0 12px;
   background:linear-gradient(160deg,#FFFDF6 10%,#D9D2C2 60%,#9C9587 100%);
   -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
 }
 .hero .sub{font-size:1.06rem;color:var(--dim);max-width:34ch;margin-bottom:22px}
 .hero .stats{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
@@ -140,8 +142,8 @@ svg{display:block}
   position:absolute;top:12px;left:16px;font-size:1.05rem;font-weight:800;color:var(--amber);opacity:.65;
   letter-spacing:.05em;
 }
-.card h3{font-size:1.14rem;margin-bottom:6px;padding-left:34px}
-.card .tag{color:var(--dim);font-size:.9rem;margin-bottom:12px;padding-left:34px}
+.card h3{font-size:1.14rem;margin-bottom:6px;padding-left:38px}
+.card .tag{color:var(--dim);font-size:.9rem;margin-bottom:12px;padding-left:38px}
 .card .meta{display:flex;align-items:center;gap:10px;font-size:.78rem;color:var(--dim2)}
 .bar{height:4px;border-radius:99px;background:rgba(255,255,255,.08);flex:1;overflow:hidden}
 .bar > i{display:block;height:100%;background:linear-gradient(90deg,#2FB37C,#4BE0A2);border-radius:99px;width:0}
@@ -289,7 +291,7 @@ body{padding-bottom:calc(78px + var(--safe-b))}
 <header class="topbar">
   <div class="row">
     <button class="icon-btn" id="tbBack" aria-label="رجوع"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
-    <div class="brand" id="tbBrand"><span class="dot"></span><span>كورة ١٠١</span></div>
+    <div class="brand" id="tbBrand"><span class="dot"></span><span>كورة 101</span></div>
     <div class="tb-title" id="tbTitle"></div>
     <button class="icon-btn" id="tbSearch" aria-label="بحث"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
   </div>
@@ -309,7 +311,7 @@ window.C = window.C || {};
 C.sections = C.sections || [];
 
 C.sections.push({
-  id: 'rules', num: '٠١', title: 'قوانين اللعبة',
+  id: 'rules', num: '01', title: 'قوانين اللعبة',
   tagline: 'اللي بيحصل في الملعب وليه الحكم بيصفّر',
   desc: 'من التسلل للكارت الأحمر، من غير كلام معقد. لو فهمت القسم ده، تقدر تتفرج على أي ماتش وتفهم ٩٠٪ من اللي بيحصل.',
   lessons: [
@@ -435,7 +437,7 @@ C.sections.push({
 });
 
 C.sections.push({
-  id: 'positions', num: '٠٢', title: 'المراكز في الملعب',
+  id: 'positions', num: '02', title: 'المراكز في الملعب',
   tagline: 'مين بيعمل إيه، وإزاي تعرف اللاعب الكويس',
   desc: 'الملعب بيتقسم لخطوط، وكل خط فيه أدوار مختلفة. اللي هيفهم ده هيبقى قادر يتكلم عن أي ماتش بثقة.',
   lessons: [
@@ -445,7 +447,9 @@ C.sections.push({
       blocks: [
         { t: 'p', x: 'لما تسمع «٤-٣-٣»، ده مش كلام فاضي: ٤ مدافعين، ٣ في الوسط، ٣ في الهجوم. الرقم الأول دايمًا من ناحية الدفاع.' },
         { t: 'p', x: 'أرقام القمصان الكلاسيكية بقت دليل سريع: ١ للحارس، ٢ و٣ للظهيرين، ٤ و٥ لقلوب الدفاع، ٦ للوسط المدافع، ٨ للوسط، ١٠ لصانع الألعاب، ٧ و١١ للأجنحة، ٩ للمهاجم.' },
-        { t: 'tip', x: 'الأرقام دي مش قانون، بس معظم الناس بتتكلم بيها. لو حد قال «الستة بتاعهم جامد»، قصده لاعب الوسط المدافع.' }
+        { t: 'p', x: 'المهم تعرف إن المركز اسمه بيقول دوره في اللحظة، مش مكانه الثابت. نفس اللاعب ممكن يبقى «ظهير» وهو بيدافع، و«جناح» وهو بيهاجم. الكورة الحديثة بتحب اللاعب اللي يعمل الاتنين.' },
+        { t: 'tip', x: 'الأرقام دي مش قانون، بس معظم الناس بتتكلم بيها. لو حد قال «الستة بتاعهم جامد»، قصده لاعب الوسط المدافع.' },
+        { t: 'p', x: 'حاجة عملية: في أول ٥ دقايق من أي ماتش، ثبّت عينك على لاعب واحد بس. شوف هو واقف فين وهو بيدافع، وفين بيروح لما فريقه ياخد الكورة. هتفهم الفريق كله من اللاعب ده.' }
       ]
     },
     {
@@ -525,7 +529,7 @@ C.sections.push({
 
 /* القسم ٣ و ٤ */
 C.sections.push({
-  id: 'tactics', num: '٠٣', title: 'الخطط والأساليب',
+  id: 'tactics', num: '03', title: 'الخطط والأساليب',
   tagline: 'إزاي تعرف الفريق بيلعب إيه من أول ٥ دقايق',
   desc: 'التشكيل هو الشكل، والأسلوب هو الطريقة. الاتنين هتشوفهم بعينك على الشاشة من غير ما حد يقولك.',
   lessons: [
@@ -535,6 +539,7 @@ C.sections.push({
       blocks: [
         { t: 'p', x: 'التشكيل هو طريقة توزيع اللاعبين على الملعب قبل صافرة البداية. بيتكتب بأرقام من ورا لقدام: ٤-٣-٣ يعني ٤ مدافعين، ٣ وسط، ٣ هجوم.' },
         { t: 'p', x: 'المهم تفهم حاجة: التشكيل ورق، واللعب الحقيقي بيتحرك. نفس التشكيل ممكن فريقين يلعبوه بطريقتين مختلفين تمامًا، واحد هجومي وواحد دفاعي.' },
+        { t: 'p', x: 'والأهم: كل فريق ليه شكلين. شكل وهو معاه الكورة، وشكل تاني وهو بيدافع. فريق بيلعب ٤-٣-٣ في الهجوم ممكن يبقى ٤-٤-٢ في الدفاع، والظهيرين بيرجعوا والجناحين يغطوا. اللي بيتفرج على الشكل الأول بس، بيفوته نص الماتش.' },
         { t: 'tip', x: 'لما تشوف الفريقين واقفين قبل الركلة، عدّ اللاعبين في كل خط. ده التشكيل. أول ما الماتش يبدأ، شوف مين بيطلع ومين بيثبت.' }
       ]
     },
@@ -610,7 +615,7 @@ C.sections.push({
 });
 
 C.sections.push({
-  id: 'comps', num: '٠٤', title: 'البطولات',
+  id: 'comps', num: '04', title: 'البطولات',
   tagline: 'كل بطولة شكلها إيه، وليه الناس مهتمة بيها',
   desc: 'الدوري غير الكأس، وأفريقيا غير أوروبا. هنا تعرف كل بطولة بتتلعب إزاي وليه ليها وزن.',
   lessons: [
@@ -665,7 +670,9 @@ C.sections.push({
       blocks: [
         { t: 'p', x: 'كأس العالم بتنظمها الفيفا كل ٤ سنين، وفيها منتخبات الدول. النسخة الأخيرة اتلعب فيها ٤٨ منتخب (بدل ٣٢)، مقسمين ١٢ مجموعة من ٤ فرق.' },
         { t: 'p', x: 'أول اتنين من كل مجموعة بيتأهلوا، ومعاهم أحسن ٨ فرق من أصحاب المركز التالت، فيكملوا ٣٢ فريق لدور الـ٣٢، وبعدها خروج مغلوب لحد النهائي.' },
-        { t: 'p', x: 'ليه مهمة؟ لأنها أكبر حدث رياضي في العالم، واللاعب اللي بيكسبها بيبقى في تاريخ بلده للأبد. مصر بتوصلها أحيانًا، وآخر مرة كانت ٢٠١٨.' }
+        { t: 'p', x: 'ليه مهمة؟ لأنها أكبر حدث رياضي في العالم، واللاعب اللي بيكسبها بيبقى في تاريخ بلده للأبد. مصر بتوصلها أحيانًا، وآخر مرة كانت ٢٠١٨.' },
+        { t: 'p', x: 'الفرق إن اللاعبين هنا بيلعبوا لبلدهم مش لنادي بيدفع لهم. مفيش انتقالات ولا ميركاتو، واللاعب اللي بيلعب مع فريق كبير ممكن يلاقي نفسه قدام بلده. ده اللي بيخلي الناس بتحبها أكتر من أي بطولة.' },
+        { t: 'p', x: 'التأهل بيبقى عن طريق التصفيات في كل قارة، وكل قارة ليها عدد مقاعد. عشان كده بتلاقي منتخبات بتتأهل بعد سنين انتظار، وده جزء من الحكاية.' }
       ]
     },
     {
@@ -674,6 +681,7 @@ C.sections.push({
       blocks: [
         { t: 'p', x: 'كأس أمم أفريقيا بتنظمها الكاف كل سنتين. ٢٤ منتخب بيتقسموا ٦ مجموعات من ٤، وأول اتنين من كل مجموعة بيكملوا، ومعاهم أحسن ٤ فرق من أصحاب المركز التالت، لدور الـ١٦.' },
         { t: 'p', x: 'مصر هي الأكتر تتويجًا بالبطولة (٧ مرات). البطولة بتحصل في بداية السنة أو وسطها حسب النسخة، وبتوقف الدوريات الأوروبية اللي فيها لاعبين أفارقة.' },
+        { t: 'p', x: 'بطولة أفريقيا بتتلعب كل سنتين (مش كل ٤)، وده بيخليها حاضرة أكتر في حياة الناس. آخر نسخة اتعملت في المغرب في بداية ٢٠٢٦.' },
         { t: 'tip', x: 'بطولة أفريقيا مختلفة: الجمهور قريب، الأجواء مشحونة، والفرق بتحارب على كل كورة. ناس كتير بتفضّلها على اليورو عشان الحماس.' }
       ]
     },
@@ -692,7 +700,7 @@ C.sections.push({
 
 /* القسم ٥: الأندية */
 C.sections.push({
-  id: 'clubs', num: '٠٥', title: 'الأندية الكبيرة',
+  id: 'clubs', num: '05', title: 'الأندية الكبيرة',
   tagline: 'الأهلي والزمالك، وأندية العالم اللي بتسمع عنها',
   desc: 'قبل ما تختار فريق، لازم تعرف تاريخ اللي قدامك. هنا حكاية كل نادي باختصار، وسمعته الحقيقية.',
   lessons: [
@@ -736,7 +744,7 @@ C.sections.push({
           'بيراميدز: اتأسس سنة ٢٠٠٨ باسم «الأسيوطي»، واتغير اسمه سنة ٢٠١٨. مشروع قوي وفلوس كبيرة، وكسب دوري أبطال أفريقيا سنة ٢٠٢٥ لأول مرة في تاريخه.',
           'الإسماعيلي: من الإسماعيلية، «الدراويش». عنده ٣ ألقاب دوري، وجمهوره من أعرق جماهير مصر.',
           'المصري البورسعيدي: من بورسعيد، جمهوره من أشهر وأشرس الجماهير في مصر.',
-          'الاتحاد السكندري: من الإسكندرية، «سيد البلد»، أقدم نادي في مصر.',
+          'الاتحاد السكندري: من الإسكندرية، «سيد البلد»، من أقدم وأعرق أندية مصر.',
           'سيراميكا كليوباترا، زد، سموحة، إنبي، الجونة: أندية حديثة بقت بتلعب في المقدمة وتنافس على المراكز الأولى.'
         ] },
         { t: 'p', x: 'لو انت من مدينة أو محافظة معينة، غالبًا فيه نادي بيشبهك. ده من أقوى أسباب اختيار فريق: الانتماء للمكان.' }
@@ -775,7 +783,7 @@ C.sections.push({
 
 /* الأقسام ٦ و ٧ و ٨ */
 C.sections.push({
-  id: 'terms', num: '٠٦', title: 'قاموس المحللين',
+  id: 'terms', num: '06', title: 'قاموس المحللين',
   tagline: 'الكلام اللي بتسمعه في الاستوديو، بمعنى واحد واضح',
   desc: 'أكتر من ٤٠ كلمة ومصطلح بيستخدموهم المحللين والمعلقين. كل واحد بسطر واحد. فيه صفحة قاموس كاملة وبتدور فيها.',
   lessons: [
@@ -785,6 +793,8 @@ C.sections.push({
       blocks: [
         { t: 'p', x: 'المحلل بيقول «ضغط عالي» بدل ما يقول «الفريق بيجري ورا الكورة في نص ملعب الخصم عشان يغصبهم يغلطوا». المصطلح اختصار، ولو عرفت معناه هتفهم الجملة كلها.' },
         { t: 'p', x: 'المصطلحات نوعين: نوع بيوصف اللعب (استحواذ، ضغط، كتلة)، ونوع بيوصف الأرقام (xG، استحواذ ٦٥٪، تمريرات مفتاحية).' },
+        { t: 'p', x: 'فيه كمان مصطلحات بقت جزء من الكلام اليومي: «الفار» بدل حكم الفيديو، «الأسيست» بدل التمريرة الحاسمة، «كلين شيت» بدل إن الفريق ما استقبلش. لو سمعت واحدة منهم، انت مش محتاج تترجمها في دماغك، بس تعرف المقصود.' },
+        { t: 'p', x: 'المحلل الشاطر بيستخدم المصطلح وبعدها بيشرحه بالمثال: «ضغط عالي، يعني لما المهاجمين يطلعوا على دفاع الخصم». عشان كده لو مش فاهم مصطلح، حاول تسمع الجملة اللي بعده، غالبًا فيها التفسير.' },
         { t: 'tip', x: 'لو سمعت مصطلح مش فاهمه، متخافش تسأل. الناس بتحب تشرح، والسؤال ده بالذات بيخليك محبوب عند اللي بيحب الكورة.' }
       ]
     },
@@ -825,7 +835,7 @@ C.sections.push({
 });
 
 C.sections.push({
-  id: 'pick', num: '٠٧', title: 'تختار فريقك',
+  id: 'pick', num: '07', title: 'تختار فريقك',
   tagline: 'من غير بلاستيك، ومن غير اندفاع',
   desc: 'اختيار الفريق قرار شخصي مش امتحان. هنا الأسئلة اللي تسألها لنفسك، والخيارات المحلية والعالمية.',
   lessons: [
@@ -892,7 +902,7 @@ C.sections.push({
 });
 
 C.sections.push({
-  id: 'talk', num: '٠٨', title: 'تبدأ كلام',
+  id: 'talk', num: '08', title: 'تبدأ كلام',
   tagline: 'أسئلة تخليك جزء من الكلام مش واقف على الجنب',
   desc: 'أسئلة محترمة بتفتح حوار مع أي حد بيفهم كورة، وإزاي ترد لو حد سألك.',
   lessons: [
@@ -917,7 +927,9 @@ C.sections.push({
       blocks: [
         { t: 'p', x: 'لو لسه مش اخترت، قول: «أنا لسه بتعلم، ومش عايز أختار بالعافية. بتابع دلوقتي وأشوف مين هيشدني». ده رد محترم وبيدي انطباع كويس.' },
         { t: 'p', x: 'لو اخترت فريق، قول السبب الحقيقي: «أنا من الإسماعيلية»، «عيلتي زملكاوية»، «حبيت طريقة لعبهم». السبب الحقيقي بيبان صادق.' },
-        { t: 'p', x: 'لو حد بيتريق عليك عشان فريقك خسر، رد بهدوء: «الخسارة جزء من اللعبة». اللي بيتريق بيبان أسوأ منك.' }
+        { t: 'p', x: 'لو حد بيتريق عليك عشان فريقك خسر، رد بهدوء: «الخسارة جزء من اللعبة». اللي بيتريق بيبان أسوأ منك.' },
+        { t: 'p', x: 'ولو انت في وسط ناس كلهم بيشجعوا فريق واحد وانت مختلف، متبقاش عدائي. قول «أنا بشجع التاني، وده مش هيمنعني أتفرج معاكم». الاحترام بيجيب احترام.' },
+        { t: 'p', x: 'ولو لسه مش اخترت ومحدش مقتنع، متحاولش تبرر. «لسه بشوف» إجابة كاملة، ومحدش هيزعل منك.' }
       ]
     },
     {
@@ -1135,8 +1147,27 @@ C.quizzes = {
     { q: '«التمريرة الحاسمة» هي؟', o: ['أي تمريرة صح', 'التمريرة اللي جابت جول', 'التمريرة الطويلة'], a: 1, w: 'الأسيست: التمريرة اللي جابت جول لزميل.' }
   ]
 };
+
+/* اختبارات إضافية: اختيار الفريق والكلام */
+C.quizzes.pick = [
+  { q: 'أهم سؤال تسأله لنفسك قبل ما تختار فريق؟', o: ['مين بيكسب أكتر؟', 'إيه أقرب فريق لقلبي ومكاني؟', 'مين أغنى فريق؟'], a: 1, w: 'الانتماء بيكمل معاك سنين. الفوز بيدور.' },
+  { q: 'المشجع اللي بيغيّر فريقه أول ما يخسر اسمه إيه؟', o: ['مشجع بلاستيك', 'مشجع محايد', 'مشجع جديد'], a: 0, w: 'البلاستيك بيختار الفايز بس، وبيسيب أول خسارة.' },
+  { q: 'فريقك خسر ماتش مهم. التصرف الصح؟', o: ['تسيبه وتشجع التاني', 'تتقبل وتكمّل معاه', 'تبطل كورة'], a: 1, w: 'الخسارة جزء من اللعبة، والكمّل هو اللي بيفرّق.' },
+  { q: 'عايز تختار فريق أوروبي. أذكى طريقة؟', o: ['تختار اللي فاز بالبطولة الأخيرة', 'تتفرج على كام ماتش وتشوف مين هيشدك', 'تختار اللي صاحبتك بيشجعه'], a: 1, w: 'المشاهدة قبل الاختيار بتخليك تختار حاجة تحبها فعلاً.' },
+  { q: 'حد سألك «بتشجع مين؟» وانت لسه مش اخترت. ترد إزاي؟', o: ['تختار فريق عشان تخلص', 'تقول بصراحة إنك لسه بتتعلم', 'تغيّر الموضوع'], a: 1, w: 'الصدق بيدي انطباع أفضل من اختيار متسرع.' },
+  { q: 'أكبر ميزة إنك تشجع فريق محلي؟', o: ['الماتشات قريبة والانتماء حقيقي', 'بيكسب دايمًا', 'التذاكر مجانية'], a: 0, w: 'القرب والانتماء بيخلوا التجربة حقيقية مش متابعة من بعيد.' }
+];
+
+C.quizzes.talk = [
+  { q: 'أحسن سؤال تفتح بيه كلام كورة مع حد بيفهم؟', o: ['مين هيكسب؟', 'مين أحسن لاعب شفت في حياتك؟', 'إيه رأيك في المدرب؟'], a: 1, w: 'الأسئلة اللي بتخلي اللي قدامك يحكي بتفتح الحوار.' },
+  { q: 'ليه «مين هيكسب؟» مش أحسن بداية؟', o: ['لأنها إجابة كلمة واحدة وبتقفل الكلام', 'لأنها سؤال صعب', 'لأنها مش من الكورة'], a: 0, w: 'سؤال مغلق = إجابة قصيرة = كلام بيخلص بسرعة.' },
+  { q: 'حد بيتكلم عن ماتش مشفتهوش. تعمل إيه؟', o: ['تدّي رأي عشان متبانش جاهل', 'تقول مشفتوش وتسأله إيه اللي حصل', 'تغيّر الموضوع'], a: 1, w: 'الصدق مع سؤال صادق بيعلّمك ويخليك محبوب.' },
+  { q: 'فريقك خسر وواحد بيتريق عليك. الرد الأحسن؟', o: ['تشتمه', 'ترد بهدوء إن الخسارة جزء من اللعبة', 'تسيب المكان'], a: 1, w: 'الهدوء بيخلي اللي بيتريق هو اللي يبان وحش.' },
+  { q: 'حاجة متعملهاش في جلسة كورة؟', o: ['تريق على فريق حد بشكل شخصي', 'تسأل عن حاجة مش فاهمها', 'تسمع أكتر ما تتكلم'], a: 0, w: 'التنوير في الكورة عادي، الإهانة مش عادي.' },
+  { q: 'سمعت مصطلح مش فاهمه. تعمل إيه؟', o: ['تعدّي الكلام وتعمل نفسك فاهم', 'تسأل عنه', 'تسيب الجلسة'], a: 1, w: 'السؤال بيعلّمك، والناس بتحب تشرح لما حد يهتم.' }
+];
 </script>
-<script>/* ===== كورة ١٠١ — التطبيق ===== */
+<script>/* ===== كورة 101 — التطبيق ===== */
 (function(){
   'use strict';
   var app = document.getElementById('app');
@@ -1166,8 +1197,7 @@ C.quizzes = {
       .replace(/[^\u0600-\u06FF0-9a-z ]/g,' ')
       .replace(/\s+/g,' ').trim();
   }
-  var AR = ['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
-  function arNum(n){ return String(n).replace(/[0-9]/g, function(d){ return AR[+d]; }); }
+  function arNum(n){ return String(n); }
 
   /* ===== أيقونات ===== */
   var ICON = {
@@ -1207,10 +1237,16 @@ C.quizzes = {
     }).join('');
 
     return '<div class="hero wrap">'
+      + '<svg class="pitch" viewBox="0 0 400 320" fill="none" stroke="rgba(236,229,212,.13)" stroke-width="1" aria-hidden="true">'
+      +   '<circle cx="330" cy="70" r="86"/>'
+      +   '<circle cx="330" cy="70" r="3" fill="rgba(63,207,147,.5)" stroke="none"/>'
+      +   '<path d="M0 200h400"/>'
+      +   '<path d="M330 -16v172" stroke="rgba(227,178,92,.22)"/>'
+      + '</svg>'
       + '<div class="kicker">دليل المبتدئ</div>'
-      + '<h1>كورة ١٠١</h1>'
+      + '<h1>كورة 101</h1>'
       + '<p class="sub">من أول «إيه ده؟» لحد ما تتكلم في الكورة بثقة. بالعربي، وبالعقل.</p>'
-      + '<div class="stats"><span class="chip">تقدّمك <b>'+arNum(pct)+'٪</b></span><span class="chip">'+arNum(total)+' درس</span><span class="chip">٦ اختبارات</span></div>'
+      + '<div class="stats"><span class="chip">تقدّمك <b>'+arNum(pct)+'٪</b></span><span class="chip">'+arNum(total)+' درس</span><span class="chip">'+arNum(Object.keys(C.quizzes).length)+' اختبارات</span></div>'
       + '<a class="btn primary" href="#/l/'+SECTIONS[0].id+'/0">يلا نبدأ من الأول</a>'
       + '</div>'
       + '<div class="wrap">'
@@ -1428,7 +1464,7 @@ C.quizzes = {
   }
 
   function foot(){
-    return '<div class="foot"><div class="sig">KERO BASHA</div><div class="sm">كورة ١٠١ · يعمل أوفلاين · من غير حساب</div></div>';
+    return '<div class="foot"><div class="sig">KERO BASHA</div><div class="sm">كورة 101 · يعمل أوفلاين · من غير حساب</div></div>';
   }
 
   /* ===== راوتر ===== */
@@ -1436,8 +1472,8 @@ C.quizzes = {
   function route(){
     var h = location.hash.replace(/^#\/?/, '');
     var parts = h.split('/').filter(function(x){ return x !== ''; });
-    var html = '', title = 'كورة ١٠١', back = false;
-    if(parts.length === 0){ html = viewHome(); title = 'كورة ١٠١'; }
+    var html = '', title = 'كورة 101', back = false;
+    if(parts.length === 0){ html = viewHome(); title = 'كورة 101'; }
     else if(parts[0] === 's'){ var s = secById(parts[1]); html = viewSection(parts[1]); title = s ? s.title : 'القسم'; back = true; }
     else if(parts[0] === 'l'){ var s2 = secById(parts[1]); var li = parseInt(parts[2],10); html = viewLesson(parts[1], parts[2]); title = s2 && s2.lessons[li] ? s2.lessons[li].title : 'درس'; back = true; }
     else if(parts[0] === 'q'){ var s3 = secById(parts[1]); html = viewQuiz(parts[1]); title = s3 ? 'اختبار · '+s3.title : 'اختبار'; back = true; }
@@ -1448,7 +1484,7 @@ C.quizzes = {
     else { html = viewNotFound(); }
 
     app.innerHTML = html;
-    tbTitle.textContent = title;
+    tbTitle.textContent = back ? title : '';
     tbBack.style.display = back ? 'grid' : 'none';
     tbBrand.style.display = back ? 'none' : 'flex';
     tbSearch.style.display = (parts[0]==='search' || parts[0]==='g') ? 'none' : 'grid';
