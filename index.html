@@ -87,7 +87,7 @@ svg{display:block}
 .brand .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 14px rgba(63,207,147,.7)}
 
 /* ===== هيرو ===== */
-.hero{position:relative;padding:30px 0 8px;overflow:hidden}
+.hero{position:relative;padding-top:30px;padding-bottom:8px;overflow:hidden}
 .hero .pitch{position:absolute;top:-70px;right:-30px;width:340px;height:auto;opacity:.85;pointer-events:none}
 .hero > *{position:relative}
 .kicker{
@@ -290,7 +290,7 @@ body{padding-bottom:calc(78px + var(--safe-b))}
 
 <header class="topbar">
   <div class="row">
-    <button class="icon-btn" id="tbBack" aria-label="رجوع"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <button class="icon-btn" id="tbBack" aria-label="رجوع"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
     <div class="brand" id="tbBrand"><span class="dot"></span><span>كورة 101</span></div>
     <div class="tb-title" id="tbTitle"></div>
     <button class="icon-btn" id="tbSearch" aria-label="بحث"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
@@ -1201,7 +1201,7 @@ C.quizzes.talk = [
 
   /* ===== أيقونات ===== */
   var ICON = {
-    back:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>',
+    back:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>',
     search:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>',
     home:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 10v10h14V10"/></svg>',
     book:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 016.5 3H20v16H6.5A2.5 2.5 0 004 21.5z"/><path d="M4 18.5V5.5"/></svg>',

@@ -1,4 +1,4 @@
-const V = 'k101-v2';
+const V = 'k101-v3';
 const ASSETS = ['./','./index.html','./manifest.webmanifest','./cairo-arabic.woff2','./cairo-latin.woff2','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
