@@ -1,7 +1,14 @@
-const V = 'k101-v3';
-const ASSETS = ['./','./index.html','./manifest.webmanifest','./cairo-arabic.woff2','./cairo-latin.woff2','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
+const V = 'k101-v4';
+const ASSETS = ['./manifest.webmanifest','./cairo-arabic.woff2','./cairo-latin.woff2','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(V).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
+  e.waitUntil((async () => {
+    const c = await caches.open(V);
+    await c.addAll(ASSETS);
+    const r = await fetch('./index.html?v=' + V, { cache: 'no-store' });
+    await c.put('./index.html', r.clone());
+    await c.put('./', r);
+    await self.skipWaiting();
+  })());
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim()));
